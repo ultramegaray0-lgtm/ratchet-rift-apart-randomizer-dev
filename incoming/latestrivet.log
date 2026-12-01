@@ -1,0 +1,1081 @@
+[rivet] init
+[rivet] version 2.0.1[rivet] game = E:\Users\Ray\Desktop\Games\Ratchet.and.Clank.Rift.Apart Modded\RiftApart.exe
+[loader] mod path mods/default does not exist! skipping.
+[loader] mod path mods/ARSENAL_RESTORED does not exist! skipping.
+[loader] mod path mods/ARSENAL_RESTORED.stage does not exist! skipping.
+[loader] mod path mods/RandoEnemies.stage is overstrike stage format.
+[loader] 80097DED02BAD963 resolved to asset id 80097ded02bad963, type 0, language 0
+[loader] 8045716F0B07FC79 resolved to asset id 8045716f0b07fc79, type 0, language 0
+[loader] 80CC61E59320D466 resolved to asset id 80cc61e59320d466, type 0, language 0
+[loader] 80D09E3DFA2F8264 resolved to asset id 80d09e3dfa2f8264, type 0, language 0
+[loader] 8241AB5F171B1719 resolved to asset id 8241ab5f171b1719, type 0, language 0
+[loader] 824BAD7DAB9284A5 resolved to asset id 824bad7dab9284a5, type 0, language 0
+[loader] 83AFAAA23A8FB792 resolved to asset id 83afaaa23a8fb792, type 0, language 0
+[loader] 852C08CA3AA9CB05 resolved to asset id 852c08ca3aa9cb05, type 0, language 0
+[loader] 867F7E25EF0492D6 resolved to asset id 867f7e25ef0492d6, type 0, language 0
+[loader] 86F811E2EEC09A66 resolved to asset id 86f811e2eec09a66, type 0, language 0
+[loader] 8816C71835388B03 resolved to asset id 8816c71835388b03, type 0, language 0
+[loader] 89D86865003AA63A resolved to asset id 89d86865003aa63a, type 0, language 0
+[loader] 8BE347479787E67E resolved to asset id 8be347479787e67e, type 0, language 0
+[loader] 8CC9DF44D7022686 resolved to asset id 8cc9df44d7022686, type 0, language 0
+[loader] 90E82C6B8BF1CF09 resolved to asset id 90e82c6b8bf1cf09, type 0, language 0
+[loader] 94FB58B914E96790 resolved to asset id 94fb58b914e96790, type 0, language 0
+[loader] 95B77F36997EF09F resolved to asset id 95b77f36997ef09f, type 0, language 0
+[loader] 97C61F0EA0A7ED29 resolved to asset id 97c61f0ea0a7ed29, type 0, language 0
+[loader] 97D1C42190DB6203 resolved to asset id 97d1c42190db6203, type 0, language 0
+[loader] 9885B11B435A1495 resolved to asset id 9885b11b435a1495, type 0, language 0
+[loader] 9BA30E094ED052B7 resolved to asset id 9ba30e094ed052b7, type 0, language 0
+[loader] 9C384EBE6A82AC64 resolved to asset id 9c384ebe6a82ac64, type 0, language 0
+[loader] A216A2E57CBCFC46 resolved to asset id a216a2e57cbcfc46, type 0, language 0
+[loader] A3302F3E0B956231 resolved to asset id a3302f3e0b956231, type 0, language 0
+[loader] A34E95C2AA78EB9D resolved to asset id a34e95c2aa78eb9d, type 0, language 0
+[loader] A380A305746A2353 resolved to asset id a380a305746a2353, type 0, language 0
+[loader] A3DC23A15D03C8EE resolved to asset id a3dc23a15d03c8ee, type 0, language 0
+[loader] A564687338CFCD77 resolved to asset id a564687338cfcd77, type 0, language 0
+[loader] A74871F8407AD325 resolved to asset id a74871f8407ad325, type 0, language 0
+[loader] AA55B158AA1FB03B resolved to asset id aa55b158aa1fb03b, type 0, language 0
+[loader] AAA2124DFBB44ADA resolved to asset id aaa2124dfbb44ada, type 0, language 0
+[loader] AC229BE9F70073AB resolved to asset id ac229be9f70073ab, type 0, language 0
+[loader] AC61B87B4703944B resolved to asset id ac61b87b4703944b, type 0, language 0
+[loader] ACB8A629EFD5730D resolved to asset id acb8a629efd5730d, type 0, language 0
+[loader] AD77B7883A9AB0E4 resolved to asset id ad77b7883a9ab0e4, type 0, language 0
+[loader] B01B18D01F7E68A4 resolved to asset id b01b18d01f7e68a4, type 0, language 0
+[loader] B21E68291A604C18 resolved to asset id b21e68291a604c18, type 0, language 0
+[loader] B31FD1DC07EA15DE resolved to asset id b31fd1dc07ea15de, type 0, language 0
+[loader] B57A28699BEFA348 resolved to asset id b57a28699befa348, type 0, language 0
+[loader] B8795B4BA5548E8B resolved to asset id b8795b4ba5548e8b, type 0, language 0
+[loader] B8D4420EA7AC3256 resolved to asset id b8d4420ea7ac3256, type 0, language 0
+[loader] BA109E2699A73B42 resolved to asset id ba109e2699a73b42, type 0, language 0
+[loader] BA6C40824961ECB4 resolved to asset id ba6c40824961ecb4, type 0, language 0
+[loader] BC249C3B41EEE001 resolved to asset id bc249c3b41eee001, type 0, language 0
+[loader] BF68FE565BB13886 resolved to asset id bf68fe565bb13886, type 0, language 0
+[loader] ui/loaded/exported/hud/mm_0.json resolved to asset id 9e1febbd584dcea0, type 0, language 0
+[loader] ui/loaded/exported/hud/mm_1.json resolved to asset id 867edeea84c95751, type 0, language 0
+[loader] ui/loaded/exported/hud/mm_2.json resolved to asset id aedd8112e144fd43, type 0, language 0
+[loader] ui/loaded/exported/hud/mm_3.json resolved to asset id b6bcb4453dc064b2, type 0, language 0
+[loader] ui/loaded/exported/hud/mm_4.json resolved to asset id 9b2d1528c19c2ec7, type 0, language 0
+[loader] ui/loaded/exported/hud/mm_5.json resolved to asset id 834c207f1d18b736, type 0, language 0
+[loader] ui/loaded/exported/hud/mm_6.json resolved to asset id abef7f8778951d24, type 0, language 0
+[loader] ui/loaded/exported/hud/mm_7.json resolved to asset id b38e4ad0a41184d5, type 0, language 0
+[loader] registered 8 ui slots of 1024 bytes
+[events] event system at 00007FF65B15A8C0, QueueEvent at 00007FF655F56A60
+[time] time scale system at 00007FF65A3A02E0
+[camera] fov scale at 00007FF65A1DEEC8
+[camera] camera system at 00007FF65A1DEDE0
+[hud] ShowMessage at 00007FF65551D160
+[vanity] EquipBundle at 00007FF65577A8E0
+[hero_look] HandleTransformationEvent at 00007FF655428D40, OnTransformationPostActivate at 00007FF6556363F0
+[configs] config asset manager at 00007FF65A1EBFE0
+[script] signal queue at 00007FF65B64FB00
+[travel] checkpoints at load system +0xe08d0, warp request at 00007FF655643900
+[rivet] scripts and the bridge pump on the game thread
+[script] enabled, loading from scripts on the first frame
+[rivet] starting ddl thread
+[rivet] loading renderdoc
+[rivet] loaded "rando_give.dll"
+[rivet] init complete
+[bridge] listening on \\.\pipe\rivet_hook
+[overlay] loading dxgi and d3d12...
+[overlay] overwriting D3D12CommandQueue vtable...
+[overlay] overwriting DXGISwapChain vtable...
+[overlay] finished
+[events] 2197 event classes registered
+[script] [rando]	RANDO-REAL	loaded:	on	(weapons and gadgets)	
+[script] [rando]	RANDO-REAL	direct delivery: helper at 7FEF00000000: ready
+[script] [rando]	cannot subscribe yet	RuinScriptPickupEvent	there is no event class called RuinScriptPickupEvent
+[script] [rando]	RANDO-COLLECTIBLE event classes watched (logged, never paid):	none	| not in this game:	CraiggerbearPickedUpEvent, CraiggerBearPickedUpEvent, CollectiblePickedUpEvent, CollectibleCollectedEvent, CollectibleFoundEvent, GainCollectibleEvent, PickupCollectedEvent, RYNOPlanCollectedEvent, RuinTokenCollectedEvent
+[script] [rando]	RANDO-KEYS	keyboard keys on	| planet shuffle 0, give items back Ctrl+0 twice
+[script] [rando]	Randomizer 10.1.1 loaded (data 5.1.0, generator 10.11.0)
+[script] [rando]	RANDO-STATUS events subscribed 23/24
+[script] [rando]	RANDO-CAMPAIGN director loaded	capabilities: none verified yet
+[script] [rando]	RANDO-SHOP	loaded (15 vendor weapons)
+[script] [rando]	RANDO-ARMOR	loaded (21 armor pieces, interception needs rando_give.dll v5)
+[script] [rando]	RANDO-TRAVEL	loaded
+[script] [rando]	RANDO-HUB	loaded (10.1.1)
+[script] [rando]	RANDO-SPAWNERS	spawner layer loaded (SpawnerScriptAction Templates; families 48 bot classes)
+[script] [rando]	RANDO-ENEMIES	variable route loaded (V5.1, kit 10.1.1): factory Templates, node Template, node Template group; plugs Templates 3990217346 Template 1835115251; combat compatibility max; ALL enemies (movement mixed, spent spawners change too, Nefarious troopers included)
+[script] [rando]	RANDO-OMEGA	loaded (10.0.42: Omega from the game's type data; nothing is read while the game loads)
+[script] [rando]	RANDO-STAGE	loaded (10.1.1, stage Lua 1.1.0, scale 2.0.0): the .stage Enemy Randomizer's check - it changes nothing; the manifest is read on the first frame
+[script] [rando]	RANDO-ENEMIES	registry: 220 template uid(s) added from the game's zone data (19_rando_enemy_registry.lua)
+[script] [rando]	RANDO-V	V5 V key loaded (mission ledger + live verification; no state writes)
+[script] [rando]	RANDO-SPAWNERS	Boss Randomizer	is installed (	boss-tier enemies	)
+[script] [rando]	RANDO-BOSS	installed (OFF until the save says otherwise) - = turns it on / off, Ctrl+= shows what it changed; 8 story boss fights are kept as they are
+[script] [rando]	RANDO-BOSS	combat compatibility: all - boss-tier enemies swap among themselves (watched; story bosses stay)
+[script] [rando]	RANDO-SPAWNERS	Chaos Randomizer	is installed (	every enemy and boss, priority, no guards	)
+[script] [rando]	RANDO-CHAOS	installed (OFF until the save says otherwise) - BACKSPACE turns it on / off, Ctrl+BACKSPACE shows what it changed. NO safety guards; priority over the Enemy and Boss Randomizers while ON
+[script] [rando]	RANDO-SPAWNERS	Enemy Randomizer	is installed (	regular enemies	)
+[script] [rando]	RANDO-ENEMY	installed (ON until the save says otherwise) - - turns it on / off, Ctrl+- shows what it changed; F11 emergency safe mode restores loaded stage/runtime enemy replacements; V tracks the live mission and attempts verified recovery when the helper supports it
+[script] loaded 23 of 23 scripts, 4 frame and 7 key callbacks
+[bridge] script.exec return rando_bridge_status() took 172ms on the engine thread
+[script] [rando]	RANDO-KIT release V5.1 (kit 10.1.1)
+[script] [rando]	RANDO-KIT all 12 required scripts are 10.1.1
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE REGISTRY: requesting 26 actor asset(s) from the all-planet catalog
+[script] [rando]	RANDO-ENEMIES	GLOBAL PRELOAD: ready 0/26 | pending 26 | failed 0 | retrying while loading
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE POOL: resident 0 | walker 0 | flyer 0 | turret 0 | compatibility max | movement mixed
+[script] [rando]	RANDO-LOAD a load began (1.17 s without a frame) - Omega and the Enemy Randomizer read nothing until it is over
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE SPAWN FAILED characters/enemy/enm_wasp_rcf/actors/enm_indigenous_wasp.actor attempt 1: native SpawnActorFromAsset raised an exception for the loaded actor asset
+[script] [rando]	RANDO-LOAD the load is over (1 frame(s))
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE SPAWN FAILED characters/enemy/enm_neo_nefarious_grenadier/enm_neo_nefarious_grenadier.actor attempt 1: native SpawnActorFromAsset raised an exception for the loaded actor asset
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE SPAWN FAILED characters/enemy/enm_neo_nefarious_hover/actors/enm_neo_nefarious_hover.actor attempt 1: native SpawnActorFromAsset raised an exception for the loaded actor asset
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE SPAWN FAILED characters/enemy/enm_neo_nefarious_sniper/enm_neo_nefarious_sniper.actor attempt 1: native SpawnActorFromAsset raised an exception for the loaded actor asset
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE SPAWN FAILED characters/enemy/enm_neo_nefarious_swarmer/actors/enm_neo_nefarious_swarmer.actor attempt 1: native SpawnActorFromAsset raised an exception for the loaded actor asset
+[script] [rando]	RANDO-SEED ARSENAL_RESTORED is not installed: its weapons stay out (the companion checked rivet.toml and the game's toc)
+[script] [rando]	RANDO-SEED generating seed	torren-kit-zurkie-527	(random seed from the companion)
+[script] [rando]	RANDO-SETTINGS	omega_early: 4 of the 4 early locations that would give Bolts or Raritanium hold an Omega version (Gold Bolts, Spybots, Lorbs and the early weapons keep their items)
+[script] [rando]	RANDO-SETTINGS	weapon quota (2 per planet's missions, 2 per planet's collectibles): 14 moved, 8 also sold by Ms. Zurkon, 0 of her slots closed (2 checked moves)
+[script] [rando]	RANDO-SETTINGS	raritanium rewards scaled down to the raritanium_budget of 2000 (they would have given 6745)
+[script] [rando]	RANDO-SEED ready	torren-kit-zurkie-527	59d90807af10	preset balanced	attempt 1
+[script] [rando]	RANDO-SEED share code	RA10|torren-kit-zurkie-527|balanced|distribution=goldbolts_first,omega_early=true,travel_lock=true,weapon_xp=true
+[script] [rando]	RANDO-STAGE	enemy source: Lua runtime route (no .stage manifest installed)
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE SPAWN FAILED characters/enemy/enm_wasp_rcf/actors/enm_indigenous_wasp.actor attempt 2: native SpawnActorFromAsset raised an exception for the loaded actor asset
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE SPAWN FAILED characters/enemy/enm_neo_nefarious_grenadier/enm_neo_nefarious_grenadier.actor attempt 2: native SpawnActorFromAsset raised an exception for the loaded actor asset
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE SPAWN FAILED characters/enemy/enm_neo_nefarious_hover/actors/enm_neo_nefarious_hover.actor attempt 2: native SpawnActorFromAsset raised an exception for the loaded actor asset
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE SPAWN FAILED characters/enemy/enm_neo_nefarious_sniper/enm_neo_nefarious_sniper.actor attempt 2: native SpawnActorFromAsset raised an exception for the loaded actor asset
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE SPAWN FAILED characters/enemy/enm_neo_nefarious_swarmer/actors/enm_neo_nefarious_swarmer.actor attempt 2: native SpawnActorFromAsset raised an exception for the loaded actor asset
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE SPAWN FAILED characters/enemy/enm_wasp_rcf/actors/enm_indigenous_wasp.actor attempt 3: native SpawnActorFromAsset raised an exception for the loaded actor asset
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE SPAWN FAILED characters/enemy/enm_neo_nefarious_grenadier/enm_neo_nefarious_grenadier.actor attempt 3: native SpawnActorFromAsset raised an exception for the loaded actor asset
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE SPAWN FAILED characters/enemy/enm_neo_nefarious_hover/actors/enm_neo_nefarious_hover.actor attempt 3: native SpawnActorFromAsset raised an exception for the loaded actor asset
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE SPAWN FAILED characters/enemy/enm_neo_nefarious_sniper/enm_neo_nefarious_sniper.actor attempt 3: native SpawnActorFromAsset raised an exception for the loaded actor asset
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE SPAWN FAILED characters/enemy/enm_neo_nefarious_swarmer/actors/enm_neo_nefarious_swarmer.actor attempt 3: native SpawnActorFromAsset raised an exception for the loaded actor asset
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE SPAWN FAILED characters/enemy/enm_wasp_rcf/actors/enm_indigenous_wasp.actor attempt 4: native SpawnActorFromAsset raised an exception for the loaded actor asset
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE SPAWN FAILED characters/enemy/enm_neo_nefarious_grenadier/enm_neo_nefarious_grenadier.actor attempt 4: native SpawnActorFromAsset raised an exception for the loaded actor asset
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE SPAWN FAILED characters/enemy/enm_neo_nefarious_hover/actors/enm_neo_nefarious_hover.actor attempt 4: native SpawnActorFromAsset raised an exception for the loaded actor asset
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE SPAWN FAILED characters/enemy/enm_neo_nefarious_sniper/enm_neo_nefarious_sniper.actor attempt 4: native SpawnActorFromAsset raised an exception for the loaded actor asset
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE SPAWN FAILED characters/enemy/enm_neo_nefarious_swarmer/actors/enm_neo_nefarious_swarmer.actor attempt 4: native SpawnActorFromAsset raised an exception for the loaded actor asset
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE SPAWN FAILED characters/enemy/enm_thug_brawler_rcn/actors/enm_thugs4less_biker.actor attempt 1: native SpawnActorFromAsset raised an exception for the loaded actor asset
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE SPAWN FAILED characters/enemy/enm_neo_nefarious_shooter/enm_neo_nefarious_shooter.actor attempt 1: native SpawnActorFromAsset raised an exception for the loaded actor asset
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE SPAWN FAILED characters/enemy/enm_pirate_robot_q4b/actors/enm_pirate_robot_shooter.actor attempt 1: native SpawnActorFromAsset raised an exception for the loaded actor asset
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE SPAWN FAILED characters/enemy/enm_thug_brawler_rcn/actors/enm_thugs4less_grenadier.actor attempt 1: native SpawnActorFromAsset raised an exception for the loaded actor asset
+[script] [rando]	RANDO-ENEMIES	ASSET enm_amoeboid_large_ps4 (swarmer, GameBotAmoeboid): characters\enemy\enm_amoeboid_large_ps4\enm_amoeboid_large_ps4.actor
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE READY enm_amoeboid_large_ps4 | swarmer/GameBotAmoeboid | uid F00D08E11D640000 | handle 1048771
+[script] [rando]	RANDO-ENEMIES	GLOBAL PRELOAD: ready 1/26 | pending 25 | failed 0 | retrying while loading
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE POOL: resident 1 | walker 1 | flyer 0 | turret 0 | compatibility max | movement mixed
+[script] [rando]	RANDO-ENEMIES	ASSET enm_amoeboid_medium_ps4 (swarmer, GameBotAmoeboid): characters\enemy\enm_amoeboid_medium_ps4\enm_amoeboid_medium_ps4.actor
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE READY enm_amoeboid_medium_ps4 | swarmer/GameBotAmoeboid | uid F00D79216F3E0000 | handle 1048772
+[script] [rando]	RANDO-ENEMIES	GLOBAL PRELOAD: ready 2/26 | pending 24 | failed 0 | retrying while loading
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE POOL: resident 2 | walker 2 | flyer 0 | turret 0 | compatibility max | movement mixed
+[script] [rando]	RANDO-ENEMIES	ASSET enm_amoeboid_small_ps4 (swarmer, GameBotAmoeboid): characters\enemy\enm_amoeboid_small_ps4\enm_amoeboid_small_ps4.actor
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE READY enm_amoeboid_small_ps4 | swarmer/GameBotAmoeboid | uid F00D8844D76B0000 | handle 1048773
+[script] [rando]	RANDO-ENEMIES	GLOBAL PRELOAD: ready 3/26 | pending 23 | failed 0 | retrying while loading
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE POOL: resident 3 | walker 3 | flyer 0 | turret 0 | compatibility max | movement mixed
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE SPAWN FAILED characters/enemy/enm_alien_spitter_ps4/actors/enm_indigenous_alien_spitter.actor attempt 1: native SpawnActorFromAsset raised an exception for the loaded actor asset
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE SPAWN FAILED characters/enemy/enm_toxic_crab_ps4/actors/enm_indigenous_crab.actor attempt 1: native SpawnActorFromAsset raised an exception for the loaded actor asset
+[script] [rando]	RANDO-ENEMIES	ASSET enm_indigenous_puffoid (swarmer, GameBotMeleeSwarmer): characters\enemy\enm_puffer_fish_ps4\actors\enm_indigenous_puffoid.actor
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE READY enm_indigenous_puffoid | swarmer/GameBotMeleeSwarmer | uid F00D946F461D0000 | handle 1048776
+[script] [rando]	RANDO-ENEMIES	GLOBAL PRELOAD: ready 4/26 | pending 22 | failed 0 | retrying while loading
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE POOL: resident 4 | walker 4 | flyer 0 | turret 0 | compatibility max | movement mixed
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE SPAWN FAILED characters/enemy/enm_puffer_fish_ps4/actors/enm_indigenous_puffoid_blizar.actor attempt 1: native SpawnActorFromAsset raised an exception for the loaded actor asset
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE SPAWN FAILED characters/enemy/enm_sandshark_ps4/actors/enm_indigenous_sandshark.actor attempt 1: native SpawnActorFromAsset raised an exception for the loaded actor asset
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE SPAWN FAILED characters/enemy/enm_neo_nefarious_heavy/enm_neo_nefarious_heavy.actor attempt 1: native SpawnActorFromAsset raised an exception for the loaded actor asset
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE SPAWN FAILED characters/enemy/enm_neo_nefarious_melee/enm_neo_nefarious_melee.actor attempt 1: native SpawnActorFromAsset raised an exception for the loaded actor asset
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE SPAWN FAILED characters/enemy/enm_bladeball_ps4/actors/enm_pirate_bladeball.actor attempt 1: native SpawnActorFromAsset raised an exception for the loaded actor asset
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE SPAWN FAILED characters/enemy/enm_pirate_robot_q4b/actors/enm_pirate_robot_melee.actor attempt 1: native SpawnActorFromAsset raised an exception for the loaded actor asset
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE SPAWN FAILED characters/enemy/enm_pirate_robot_q4b/actors/enm_pirate_robot_melee_zurkies.actor attempt 1: native SpawnActorFromAsset raised an exception for the loaded actor asset
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE SPAWN FAILED characters/enemy/enm_pirate_robot_q4b/actors/enm_pirate_robot_shielded.actor attempt 1: native SpawnActorFromAsset raised an exception for the loaded actor asset
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE SPAWN FAILED characters/enemy/enm_pirate_shingle_q4b/enm_pirate_shingle_q4b.actor attempt 1: native SpawnActorFromAsset raised an exception for the loaded actor asset
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE SPAWN FAILED characters/enemy/enm_thug_brawler_rcn/actors/enm_thugs4less_biker.actor attempt 2: native SpawnActorFromAsset raised an exception for the loaded actor asset
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE SPAWN FAILED characters/enemy/enm_neo_nefarious_shooter/enm_neo_nefarious_shooter.actor attempt 2: native SpawnActorFromAsset raised an exception for the loaded actor asset
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE SPAWN FAILED characters/enemy/enm_pirate_robot_q4b/actors/enm_pirate_robot_shooter.actor attempt 2: native SpawnActorFromAsset raised an exception for the loaded actor asset
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE SPAWN FAILED characters/enemy/enm_thug_brawler_rcn/actors/enm_thugs4less_grenadier.actor attempt 2: native SpawnActorFromAsset raised an exception for the loaded actor asset
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE SPAWN FAILED characters/enemy/enm_ratchet_clone_melee/actors/enm_ratchet_clone_melee.actor attempt 1: native SpawnActorFromAsset raised an exception for the loaded actor asset
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE SPAWN FAILED characters/enemy/enm_robomutt_ps4/actors/enm_thugs4less_robomutt.actor attempt 1: native SpawnActorFromAsset raised an exception for the loaded actor asset
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE SPAWN FAILED characters/enemy/enm_alien_spitter_ps4/actors/enm_indigenous_alien_spitter.actor attempt 2: native SpawnActorFromAsset raised an exception for the loaded actor asset
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE SPAWN FAILED characters/enemy/enm_toxic_crab_ps4/actors/enm_indigenous_crab.actor attempt 2: native SpawnActorFromAsset raised an exception for the loaded actor asset
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE SPAWN FAILED characters/enemy/enm_puffer_fish_ps4/actors/enm_indigenous_puffoid_blizar.actor attempt 2: native SpawnActorFromAsset raised an exception for the loaded actor asset
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE SPAWN FAILED characters/enemy/enm_sandshark_ps4/actors/enm_indigenous_sandshark.actor attempt 2: native SpawnActorFromAsset raised an exception for the loaded actor asset
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE SPAWN FAILED characters/enemy/enm_neo_nefarious_heavy/enm_neo_nefarious_heavy.actor attempt 2: native SpawnActorFromAsset raised an exception for the loaded actor asset
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE SPAWN FAILED characters/enemy/enm_neo_nefarious_melee/enm_neo_nefarious_melee.actor attempt 2: native SpawnActorFromAsset raised an exception for the loaded actor asset
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE SPAWN FAILED characters/enemy/enm_bladeball_ps4/actors/enm_pirate_bladeball.actor attempt 2: native SpawnActorFromAsset raised an exception for the loaded actor asset
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE SPAWN FAILED characters/enemy/enm_pirate_robot_q4b/actors/enm_pirate_robot_melee.actor attempt 2: native SpawnActorFromAsset raised an exception for the loaded actor asset
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE SPAWN FAILED characters/enemy/enm_pirate_robot_q4b/actors/enm_pirate_robot_melee_zurkies.actor attempt 2: native SpawnActorFromAsset raised an exception for the loaded actor asset
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE SPAWN FAILED characters/enemy/enm_pirate_robot_q4b/actors/enm_pirate_robot_shielded.actor attempt 2: native SpawnActorFromAsset raised an exception for the loaded actor asset
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE SPAWN FAILED characters/enemy/enm_pirate_shingle_q4b/enm_pirate_shingle_q4b.actor attempt 2: native SpawnActorFromAsset raised an exception for the loaded actor asset
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE SPAWN FAILED characters/enemy/enm_ratchet_clone_melee/actors/enm_ratchet_clone_melee.actor attempt 2: native SpawnActorFromAsset raised an exception for the loaded actor asset
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE SPAWN FAILED characters/enemy/enm_robomutt_ps4/actors/enm_thugs4less_robomutt.actor attempt 2: native SpawnActorFromAsset raised an exception for the loaded actor asset
+[script] [rando]	RANDO-SAVE restored:	Gold Bolts 4/25 | rewards 8/99 (+10 waiting for Coordinates) | planets open 3/10 (warp off) | hub: starts after the parade of a New Game | planets 3 | in inventory 22, probably owned 1 | armor sources 0/27 | Omega 3/20 (flag not found yet) | enemies ON (0 spawner(s) changed here, 439 enemy kind(s) known)
+[script] [rando]	notify failed:	the player hud is not loaded
+[script] [rando]	RANDO-ENEMIES	ASSET enm_thugs4less_biker (flyer, GameBotShooterJetPack): characters\enemy\enm_thug_brawler_rcn\actors\enm_thugs4less_biker.actor
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE READY enm_thugs4less_biker | flyer/GameBotShooterJetPack | uid F00DBF8CCFCF0000 | handle 1048807
+[script] [rando]	RANDO-ENEMIES	GLOBAL PRELOAD: ready 5/26 | pending 21 | failed 0 | retrying while loading
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE POOL: resident 5 | walker 4 | flyer 1 | turret 0 | compatibility max | movement mixed
+[script] [rando]	RANDO-ENEMIES	ASSET enm_neo_nefarious_shooter (ground, GameBotShooterNoFiring): characters\enemy\enm_neo_nefarious_shooter\enm_neo_nefarious_shooter.actor
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE READY enm_neo_nefarious_shooter | ground/GameBotShooterNoFiring | uid F00DC50D6E8C0000 | handle 1048808
+[script] [rando]	RANDO-ENEMIES	GLOBAL PRELOAD: ready 6/26 | pending 20 | failed 0 | retrying while loading
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE POOL: resident 6 | walker 5 | flyer 1 | turret 0 | compatibility max | movement mixed
+[script] [rando]	RANDO-ENEMIES	ASSET enm_pirate_robot_shooter (ground, GameBotShooter): characters\enemy\enm_pirate_robot_q4b\actors\enm_pirate_robot_shooter.actor
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE READY enm_pirate_robot_shooter | ground/GameBotShooter | uid F00D838519B80000 | handle 1048809
+[script] [rando]	RANDO-ENEMIES	GLOBAL PRELOAD: ready 7/26 | pending 19 | failed 0 | retrying while loading
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE POOL: resident 7 | walker 6 | flyer 1 | turret 0 | compatibility max | movement mixed
+[script] [rando]	RANDO-ENEMIES	ASSET enm_thugs4less_grenadier (ground, GameBotShooterNoFiring): characters\enemy\enm_thug_brawler_rcn\actors\enm_thugs4less_grenadier.actor
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE READY enm_thugs4less_grenadier | ground/GameBotShooterNoFiring | uid F00D8CE627470000 | handle 1048810
+[script] [rando]	RANDO-ENEMIES	GLOBAL PRELOAD: ready 8/26 | pending 18 | failed 0 | retrying while loading
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE POOL: resident 8 | walker 7 | flyer 1 | turret 0 | compatibility max | movement mixed
+[script] [rando]	RANDO-ENEMIES	ASSET enm_indigenous_alien_spitter (swarmer, GameBotMeleeSwarmer): characters\enemy\enm_alien_spitter_ps4\actors\enm_indigenous_alien_spitter.actor
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE READY enm_indigenous_alien_spitter | swarmer/GameBotMeleeSwarmer | uid F00D487AE13C0000 | handle 1048811
+[script] [rando]	RANDO-ENEMIES	GLOBAL PRELOAD: ready 9/26 | pending 17 | failed 0 | retrying while loading
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE POOL: resident 9 | walker 8 | flyer 1 | turret 0 | compatibility max | movement mixed
+[script] [rando]	RANDO-ENEMIES	ASSET enm_indigenous_crab (swarmer, GameBotMeleeSwarmer): characters\enemy\enm_toxic_crab_ps4\actors\enm_indigenous_crab.actor
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE READY enm_indigenous_crab | swarmer/GameBotMeleeSwarmer | uid F00DA78B0CED0000 | handle 1048812
+[script] [rando]	RANDO-ENEMIES	GLOBAL PRELOAD: ready 10/26 | pending 16 | failed 0 | retrying while loading
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE POOL: resident 10 | walker 9 | flyer 1 | turret 0 | compatibility max | movement mixed
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE READY enm_indigenous_puffoid_blizar | swarmer/GameBotMeleeSwarmer | uid F00D77793E290000 | handle 1048813
+[script] [rando]	RANDO-ENEMIES	GLOBAL PRELOAD: ready 11/26 | pending 15 | failed 0 | retrying while loading
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE POOL: resident 11 | walker 10 | flyer 1 | turret 0 | compatibility max | movement mixed
+[script] [rando]	RANDO-ENEMIES	ASSET enm_indigenous_wasp (flyer, GameBotShooterJetPack): characters\enemy\enm_wasp_rcf\actors\enm_indigenous_wasp.actor
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE READY enm_indigenous_wasp | flyer/GameBotShooterJetPack | uid F00DA82CE9CD0000 | handle 1048814
+[script] [rando]	RANDO-ENEMIES	GLOBAL PRELOAD: ready 12/26 | pending 14 | failed 0 | retrying while loading
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE POOL: resident 12 | walker 10 | flyer 2 | turret 0 | compatibility max | movement mixed
+[script] [rando]	RANDO-ENEMIES	ASSET enm_neo_nefarious_grenadier (flyer, GameBotShooterJetPackNoFiring): characters\enemy\enm_neo_nefarious_grenadier\enm_neo_nefarious_grenadier.actor
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE READY enm_neo_nefarious_grenadier | flyer/GameBotShooterJetPackNoFiring | uid F00DA8FB2A3C0000 | handle 1048815
+[script] [rando]	RANDO-ENEMIES	GLOBAL PRELOAD: ready 13/26 | pending 13 | failed 0 | retrying while loading
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE POOL: resident 13 | walker 10 | flyer 3 | turret 0 | compatibility max | movement mixed
+[script] [rando]	RANDO-ENEMIES	ASSET enm_neo_nefarious_hover (flyer, GameBotShooterJetPack): characters\enemy\enm_neo_nefarious_hover\actors\enm_neo_nefarious_hover.actor
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE READY enm_neo_nefarious_hover | flyer/GameBotShooterJetPack | uid F00D45C55C480000 | handle 1048816
+[script] [rando]	RANDO-ENEMIES	GLOBAL PRELOAD: ready 14/26 | pending 12 | failed 0 | retrying while loading
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE POOL: resident 14 | walker 10 | flyer 4 | turret 0 | compatibility max | movement mixed
+[script] [rando]	RANDO-ENEMIES	ASSET enm_neo_nefarious_sniper (flyer, GameBotShooterJetPackNoFiring): characters\enemy\enm_neo_nefarious_sniper\enm_neo_nefarious_sniper.actor
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE READY enm_neo_nefarious_sniper | flyer/GameBotShooterJetPackNoFiring | uid F00DB48457870000 | handle 1048817
+[script] [rando]	RANDO-ENEMIES	GLOBAL PRELOAD: ready 15/26 | pending 11 | failed 0 | retrying while loading
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE POOL: resident 15 | walker 10 | flyer 5 | turret 0 | compatibility max | movement mixed
+[script] [rando]	RANDO-ENEMIES	ASSET enm_indigenous_sandshark (swarmer, GameBotMeleeSwarmerBurrower): characters\enemy\enm_sandshark_ps4\actors\enm_indigenous_sandshark.actor
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE READY enm_indigenous_sandshark | swarmer/GameBotMeleeSwarmerBurrower | uid F00D54CB6CC50000 | handle 1048818
+[script] [rando]	RANDO-ENEMIES	GLOBAL PRELOAD: ready 16/26 | pending 10 | failed 0 | retrying while loading
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE POOL: resident 16 | walker 11 | flyer 5 | turret 0 | compatibility max | movement mixed
+[script] [rando]	RANDO-ENEMIES	ASSET enm_neo_nefarious_heavy (swarmer, GameBotMeleeSwarmer): characters\enemy\enm_neo_nefarious_heavy\enm_neo_nefarious_heavy.actor
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE READY enm_neo_nefarious_heavy | swarmer/GameBotMeleeSwarmer | uid F00DC36C89890000 | handle 1048819
+[script] [rando]	RANDO-ENEMIES	GLOBAL PRELOAD: ready 17/26 | pending 9 | failed 0 | retrying while loading
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE POOL: resident 17 | walker 12 | flyer 5 | turret 0 | compatibility max | movement mixed
+[script] [rando]	RANDO-ENEMIES	ASSET enm_neo_nefarious_melee (swarmer, GameBotMeleeSwarmer): characters\enemy\enm_neo_nefarious_melee\enm_neo_nefarious_melee.actor
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE READY enm_neo_nefarious_melee | swarmer/GameBotMeleeSwarmer | uid F00DA17F1AE80000 | handle 1048820
+[script] [rando]	RANDO-ENEMIES	GLOBAL PRELOAD: ready 18/26 | pending 8 | failed 0 | retrying while loading
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE POOL: resident 18 | walker 13 | flyer 5 | turret 0 | compatibility max | movement mixed
+[script] [rando]	RANDO-ENEMIES	ASSET enm_neo_nefarious_swarmer (swarmer, GameBotMeleeSwarmer): characters\enemy\enm_neo_nefarious_swarmer\actors\enm_neo_nefarious_swarmer.actor
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE READY enm_neo_nefarious_swarmer | swarmer/GameBotMeleeSwarmer | uid F00DB2E059170000 | handle 1048821
+[script] [rando]	RANDO-ENEMIES	GLOBAL PRELOAD: ready 19/26 | pending 7 | failed 0 | retrying while loading
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE POOL: resident 19 | walker 14 | flyer 5 | turret 0 | compatibility max | movement mixed
+[script] [rando]	RANDO-ENEMIES	ASSET enm_pirate_bladeball (swarmer, GameBotMeleeSwarmer): characters\enemy\enm_bladeball_ps4\actors\enm_pirate_bladeball.actor
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE READY enm_pirate_bladeball | swarmer/GameBotMeleeSwarmer | uid F00D88534AA30000 | handle 1048822
+[script] [rando]	RANDO-ENEMIES	GLOBAL PRELOAD: ready 20/26 | pending 6 | failed 0 | retrying while loading
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE POOL: resident 20 | walker 15 | flyer 5 | turret 0 | compatibility max | movement mixed
+[script] [rando]	RANDO-ENEMIES	ASSET enm_pirate_robot_melee (swarmer, GameBotMeleeSwarmer): characters\enemy\enm_pirate_robot_q4b\actors\enm_pirate_robot_melee.actor
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE READY enm_pirate_robot_melee | swarmer/GameBotMeleeSwarmer | uid F00D3BBB89EF0000 | handle 1048823
+[script] [rando]	RANDO-ENEMIES	GLOBAL PRELOAD: ready 21/26 | pending 5 | failed 0 | retrying while loading
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE POOL: resident 21 | walker 16 | flyer 5 | turret 0 | compatibility max | movement mixed
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE READY enm_pirate_robot_melee_zurkies | swarmer/GameBotMeleeSwarmer | uid F00D13B8E6C50000 | handle 1048824
+[script] [rando]	RANDO-ENEMIES	GLOBAL PRELOAD: ready 22/26 | pending 4 | failed 0 | retrying while loading
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE POOL: resident 22 | walker 17 | flyer 5 | turret 0 | compatibility max | movement mixed
+[script] [rando]	RANDO-ENEMIES	ASSET enm_pirate_robot_shielded (swarmer, GameBotMeleeSwarmer): characters\enemy\enm_pirate_robot_q4b\actors\enm_pirate_robot_shielded.actor
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE READY enm_pirate_robot_shielded | swarmer/GameBotMeleeSwarmer | uid F00D65B830FB0000 | handle 1048825
+[script] [rando]	RANDO-ENEMIES	GLOBAL PRELOAD: ready 23/26 | pending 3 | failed 0 | retrying while loading
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE POOL: resident 23 | walker 18 | flyer 5 | turret 0 | compatibility max | movement mixed
+[script] [rando]	RANDO-ENEMIES	ASSET enm_pirate_shingle_q4b (swarmer, GameBotMeleeSwarmer): characters\enemy\enm_pirate_shingle_q4b\enm_pirate_shingle_q4b.actor
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE READY enm_pirate_shingle_q4b | swarmer/GameBotMeleeSwarmer | uid F00D65C901F40000 | handle 1048826
+[script] [rando]	RANDO-ENEMIES	GLOBAL PRELOAD: ready 24/26 | pending 2 | failed 0 | retrying while loading
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE POOL: resident 24 | walker 19 | flyer 5 | turret 0 | compatibility max | movement mixed
+[script] [rando]	RANDO-ENEMIES	ASSET enm_ratchet_clone_melee (swarmer, GameBotMeleeSwarmer): characters\enemy\enm_ratchet_clone_melee\actors\enm_ratchet_clone_melee.actor
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE READY enm_ratchet_clone_melee | swarmer/GameBotMeleeSwarmer | uid F00D43F2DA920000 | handle 1048830
+[script] [rando]	RANDO-ENEMIES	GLOBAL PRELOAD: ready 25/26 | pending 1 | failed 0 | retrying while loading
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE POOL: resident 25 | walker 20 | flyer 5 | turret 0 | compatibility max | movement mixed
+[script] [rando]	RANDO-ENEMIES	ASSET enm_thugs4less_robomutt (swarmer, GameBotMeleeSwarmer): characters\enemy\enm_robomutt_ps4\actors\enm_thugs4less_robomutt.actor
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE READY enm_thugs4less_robomutt | swarmer/GameBotMeleeSwarmer | uid F00DECB6E2A50000 | handle 1048831
+[script] [rando]	RANDO-ENEMIES	GLOBAL PRELOAD: ready 26/26 | pending 0 | failed 0 | retrying while loading
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE POOL: resident 26 | walker 21 | flyer 5 | turret 0 | compatibility max | movement mixed
+[script] [rando]	RANDO-LOAD a load began (0.30 s without a frame) - Omega and the Enemy Randomizer read nothing until it is over
+[script] [rando]	RANDO-LOAD the load is over (2 frame(s))
+[script] [rando]	RANDO-LOAD a load began (0.26 s without a frame) - Omega and the Enemy Randomizer read nothing until it is over
+[script] ran past the 8 ms frame budget
+stack traceback:
+	scripts\02_rando_generator.lua:2582: in function <scripts\02_rando_generator.lua:2582>
+	[C]: in function 'table.sort'
+	scripts\02_rando_generator.lua:2582: in field 'serialize'
+	scripts\02_rando_generator.lua:2586: in upvalue 'ser'
+	scripts\10_rando_runtime.lua:1294: in upvalue 'export_text'
+	scripts\10_rando_runtime.lua:1304: in function 'rando_bridge_status'
+	(...tail calls...)
+[script] [rando]	RANDO-LOAD the load is over (15 frame(s))
+[DDL] indexed 8211 types for struct walking
+[script] [rando]	RANDO-DISCOVER	GainBoltEvent	NewBolts=1053252 TotalBolts=1053252
+[script] [rando]	RANDO-DISCOVER	GainRaritaniumEvent	NewRaritanium=132.0 TotalRaritanium=132.0
+[script] [rando]	RANDO-LOAD a load began (1.17 s without a frame) - Omega and the Enemy Randomizer read nothing until it is over
+[script] [rando]	RANDO-LOAD the load is over (1 frame(s))
+[script] [rando]	RANDO-LOAD a load began (1.60 s without a frame) - Omega and the Enemy Randomizer read nothing until it is over
+[script] [rando]	RANDO-LOAD the load is over (1 frame(s))
+[script] ran past the 8 ms frame budget
+stack traceback:
+	scripts\02_rando_generator.lua:2582: in function <scripts\02_rando_generator.lua:2582>
+	[C]: in function 'table.sort'
+	scripts\02_rando_generator.lua:2582: in field 'serialize'
+	scripts\02_rando_generator.lua:2586: in upvalue 'ser'
+	scripts\10_rando_runtime.lua:1294: in upvalue 'export_text'
+	scripts\10_rando_runtime.lua:1304: in function 'rando_bridge_status'
+	(...tail calls...)
+[script] scripts\02_rando_generator.lua:2586: ran past the 8 ms frame budget
+stack traceback:
+	scripts\02_rando_generator.lua:2584: in field 'serialize'
+	scripts\02_rando_generator.lua:2586: in field 'serialize'
+	scripts\02_rando_generator.lua:2586: in upvalue 'ser'
+	scripts\10_rando_runtime.lua:1294: in upvalue 'export_text'
+	scripts\10_rando_runtime.lua:1304: in function 'rando_bridge_status'
+	(...tail calls...)
+[script] [rando]	RANDO-DISCOVER	LevelLoadedEvent	
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE POOL: resident 26 | walker 21 | flyer 5 | turret 0 | compatibility max | movement mixed
+[script] scripts\02_rando_generator.lua:2586: ran past the 8 ms frame budget
+stack traceback:
+	scripts\02_rando_generator.lua:2584: in field 'serialize'
+	scripts\02_rando_generator.lua:2586: in field 'serialize'
+	scripts\02_rando_generator.lua:2586: in upvalue 'ser'
+	scripts\10_rando_runtime.lua:1294: in upvalue 'export_text'
+	scripts\10_rando_runtime.lua:1304: in function 'rando_bridge_status'
+	(...tail calls...)
+[script] ran past the 8 ms frame budget
+stack traceback:
+	scripts\02_rando_generator.lua:2582: in function <scripts\02_rando_generator.lua:2582>
+	[C]: in function 'table.sort'
+	scripts\02_rando_generator.lua:2582: in field 'serialize'
+	scripts\02_rando_generator.lua:2586: in upvalue 'ser'
+	scripts\10_rando_runtime.lua:1294: in upvalue 'export_text'
+	scripts\10_rando_runtime.lua:1304: in function 'rando_bridge_status'
+	(...tail calls...)
+[script] [rando]	RANDO-DISCOVER	MissionStateChangedEvent	MissionName=MIS_HAX_DEFAULT MissionState=1 PreviousState=0
+[script] [rando]	RANDO-DISCOVER	MissionStateChangedEvent	MissionName=MIS_ARENA_CHALLENGE_EMPTY MissionState=1 PreviousState=0
+[script] [rando]	RANDO-DISCOVER	MissionStateChangedEvent	MissionName=MIS_POCKET_DEFAULT MissionState=1 PreviousState=0
+[script] [rando]	RANDO-DISCOVER	MissionStateChangedEvent	MissionName=MIS_CLANK_DEFAULT MissionState=1 PreviousState=0
+[script] [rando]	RANDO-DISCOVER	MissionStateChangedEvent	MissionName=MIS_RYNO_PLANS MissionState=2 PreviousState=0
+[script] [rando]	RANDO-DISCOVER	StartMissionDevstatsEvent	IsReplay=false MissionName=MIS_RYNO_PLANS MissionSegmentId=E98E5FF1FA5DF1DD7D06135B05E19902
+[script] [rando]	RANDO-DISCOVER	MissionStateChangedEvent	MissionName=MIS_INTRO MissionState=2 PreviousState=0
+[script] [rando]	RANDO-ENEMIES	STORY SAFETY mission active:	MIS_INTRO
+[script] [rando]	RANDO-DISCOVER	StartMissionDevstatsEvent	IsReplay=false MissionName=MIS_INTRO MissionSegmentId=2CFED885AC3F03ADBABBEF3C3081171D
+[script] [rando]	RANDO-ENEMIES	STORY SAFETY mission started:	MIS_INTRO
+[script] [rando]	RANDO-DISCOVER	ObjectiveStateChangedEvent	MissionName=MIS_INTRO ObjectiveName=OBJ_INTRO_PROLOGUE ObjectiveState=1
+[script] [rando]	RANDO-DISCOVER	PlanetChangedEvent	NewPlanetName=NefCity
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE POOL: resident 26 | walker 21 | flyer 5 | turret 0 | compatibility max | movement mixed
+[script] [rando]	RANDO-DISCOVER	ObjectiveStateChangedEvent	MissionName=MIS_RYNO_PLANS ObjectiveName=OBJ_RYNO_PLANS ObjectiveState=1
+[script] [rando]	RANDO-DISCOVER	InventoryChangedEvent	Actor=1072440 Component=2135603
+[script] [rando]	RANDO-DISCOVER	InventoryChangedEvent	Actor=1072442 Component=2135627
+[script] [rando]	RANDO-PLANET	NefCity	nefarious_city	rewards unlocked
+[script] [rando]	RANDO-ARMOR	helper: armor give verified, armor sources on
+[script] [rando]	RANDO-SHOP	VENDOR-SIGNAL watching:	EnteredVendorEvent	| not in this game:	VendorEnteredEvent, VendorOpenedEvent, VendorOpenEvent, OpenVendorEvent, VendorMenuOpenedEvent, VendorScreenOpenedEvent, VendorUIOpenedEvent, ShopOpenedEvent, EnterVendorEvent	| logged only:	ExitedVendorEvent, HeroInteractEvent, DialogStartedEvent
+[script] [rando]	RANDO-NOTIFY	Randomizer V5.1 - seed torren-kit-zurkie-527 (59d90807af10)
+[script] [rando]	RANDO-LOAD a load began (0.28 s without a frame) - Omega and the Enemy Randomizer read nothing until it is over
+[script] [rando]	RANDO-LOAD the load is over (1 frame(s))
+[script] [rando]	RANDO-ENEMIES	STORY SAFETY ACTIVE: runtime enemy replacement paused for	MIS_INTRO	| stage-owned restored	0	| unavailable	0
+[script] [rando]	RANDO-NOTIFY	Randomizer progress restored: Gold Bolts 4/25 | rewards 8/99 (+10 waiting for Coordinates) | planets open 3/10 (warp off) | hub: starts after the parade of a New Game | planets 3 | in inventory 22, probably owned 1 | armor sources 0/27 | Omega 3/20 (flag not found yet) | enemies ON (0 spawner(s) changed here, 439 enemy kind(s) known)
+[script] [rando]	RANDO-ARMOR	intercepting 21 armor source(s)
+[script] [rando]	RANDO-DISCOVER	InventoryChangedEvent	Actor=1072446 Component=2135661
+[script] [rando]	RANDO-DISCOVER	GadgetItemAddedEvent	ConfigTypeHash=565053540 InventoryHandle=2135599 ItemHandle=2135976
+[script] [rando]	RANDO-DISCOVER	InventoryChangedEvent	Actor=1072446 Component=2135599
+[script] [rando]	RANDO-DISCOVER	GadgetItemAddedEvent	ConfigTypeHash=3505658055 InventoryHandle=2135659 ItemHandle=2135977
+[script] [rando]	RANDO-DISCOVER	InventoryChangedEvent	Actor=1072446 Component=2135659
+[script] [rando]	RANDO-DISCOVER	GadgetItemAddedEvent	ConfigTypeHash=3984731671 InventoryHandle=2135599 ItemHandle=2135978
+[script] [rando]	RANDO-DISCOVER	GadgetItemAddedEvent	ConfigTypeHash=1705612936 InventoryHandle=2135659 ItemHandle=2135979
+[script] [rando]	RANDO-DISCOVER	GadgetItemAddedEvent	ConfigTypeHash=1700739470 InventoryHandle=2135599 ItemHandle=2135983
+[script] [rando]	RANDO-DISCOVER	WeaponAddedEvent	WeaponType=1001
+[script] [rando]	RANDO-DISCOVER	InventoryChangedEvent	Actor=1072446 Component=2135613
+[script] [rando]	RANDO-DISCOVER	InventoryChangedEvent	Actor=1072446 Component=2135637
+[script] [rando]	RANDO-DISCOVER	InventoryChangedEvent	Actor=1072440 Component=2135604
+[script] [rando]	RANDO-DISCOVER	InventoryChangedEvent	Actor=1072442 Component=2135628
+[script] [rando]	RANDO-DISCOVER	SaveDataAppliedEvent	
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2109688
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=1061176 SpawnIndex=0 SpawnLocation=1061130 SpawnedHandle=1073579
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=0 SpawnIndex=0 SpawnLocation=1061721 SpawnedHandle=1073580
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=1068081 SpawnIndex=0 SpawnLocation=1063636 SpawnedHandle=1073581
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=1068071 SpawnIndex=0 SpawnLocation=1063638 SpawnedHandle=1073582
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=1061166 SpawnIndex=0 SpawnLocation=1060972 SpawnedHandle=1073583
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=1059815 SpawnIndex=0 SpawnLocation=1059690 SpawnedHandle=1073584
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=1059819 SpawnIndex=0 SpawnLocation=1059685 SpawnedHandle=1073585
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=1059819 SpawnIndex=1 SpawnLocation=1059683 SpawnedHandle=1073586
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=1059818 SpawnIndex=0 SpawnLocation=1059678 SpawnedHandle=1073587
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=1059810 SpawnIndex=0 SpawnLocation=1059749 SpawnedHandle=1073588
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=1059822 SpawnIndex=0 SpawnLocation=1059671 SpawnedHandle=1073589
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=0 SpawnIndex=0 SpawnLocation=1059774 SpawnedHandle=1073590
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=1059812 SpawnIndex=0 SpawnLocation=1059753 SpawnedHandle=1073591
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=0 SpawnIndex=0 SpawnLocation=1059735 SpawnedHandle=1073592
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=1061162 SpawnIndex=0 SpawnLocation=1060966 SpawnedHandle=1073593
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=1061155 SpawnIndex=0 SpawnLocation=1060954 SpawnedHandle=1073594
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=1061157 SpawnIndex=0 SpawnLocation=1060978 SpawnedHandle=1073595
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=1061159 SpawnIndex=0 SpawnLocation=1060960 SpawnedHandle=1073596
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=1061168 SpawnIndex=0 SpawnLocation=1060984 SpawnedHandle=1073597
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=1062335 SpawnIndex=0 SpawnLocation=1061318 SpawnedHandle=1073598
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=1062334 SpawnIndex=0 SpawnLocation=1061327 SpawnedHandle=1073599
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=0 SpawnIndex=0 SpawnLocation=1061722 SpawnedHandle=1073600
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=1068084 SpawnIndex=0 SpawnLocation=1063639 SpawnedHandle=1073601
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=1068079 SpawnIndex=0 SpawnLocation=1063637 SpawnedHandle=1073602
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=1071063 SpawnIndex=0 SpawnLocation=1070961 SpawnedHandle=1073603
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=1071066 SpawnIndex=0 SpawnLocation=1070941 SpawnedHandle=1073604
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=1071067 SpawnIndex=0 SpawnLocation=1070938 SpawnedHandle=1073605
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2130252
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2122151
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2122141
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2112628
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2112618
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2109682
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2109659
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2122169
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2122149
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=0 SpawnIndex=1 SpawnLocation=1061720 SpawnedHandle=1073606
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=1071067 SpawnIndex=1 SpawnLocation=1070937 SpawnedHandle=1073607
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=1071066 SpawnIndex=1 SpawnLocation=1070943 SpawnedHandle=1073608
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=1061168 SpawnIndex=1 SpawnLocation=1060989 SpawnedHandle=1073609
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=1061159 SpawnIndex=1 SpawnLocation=1060965 SpawnedHandle=1073610
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=1061157 SpawnIndex=1 SpawnLocation=1060983 SpawnedHandle=1073611
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=1061155 SpawnIndex=1 SpawnLocation=1060959 SpawnedHandle=1073612
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=1061162 SpawnIndex=1 SpawnLocation=1060971 SpawnedHandle=1073613
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=0 SpawnIndex=1 SpawnLocation=1059744 SpawnedHandle=1073614
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=1059812 SpawnIndex=1 SpawnLocation=1059712 SpawnedHandle=1073615
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=0 SpawnIndex=1 SpawnLocation=1059770 SpawnedHandle=1073616
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=1059822 SpawnIndex=1 SpawnLocation=1059670 SpawnedHandle=1073617
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=1059818 SpawnIndex=1 SpawnLocation=1059677 SpawnedHandle=1073618
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=1061166 SpawnIndex=1 SpawnLocation=1060977 SpawnedHandle=1073619
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=1071058 SpawnIndex=0 SpawnLocation=1071030 SpawnedHandle=1073620
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=1071061 SpawnIndex=0 SpawnLocation=1070954 SpawnedHandle=1073621
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=1070341 SpawnIndex=0 SpawnLocation=1070321 SpawnedHandle=1073622
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=1061179 SpawnIndex=0 SpawnLocation=1061080 SpawnedHandle=1073623
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=1061167 SpawnIndex=0 SpawnLocation=1061029 SpawnedHandle=1073624
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=0 SpawnIndex=2 SpawnLocation=1061727 SpawnedHandle=1073839
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=1061168 SpawnIndex=2 SpawnLocation=1060985 SpawnedHandle=1073840
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=1061159 SpawnIndex=2 SpawnLocation=1060961 SpawnedHandle=1073841
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=1061157 SpawnIndex=2 SpawnLocation=1060979 SpawnedHandle=1073842
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=1061155 SpawnIndex=2 SpawnLocation=1060955 SpawnedHandle=1073843
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=1061162 SpawnIndex=2 SpawnLocation=1060967 SpawnedHandle=1073844
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=0 SpawnIndex=2 SpawnLocation=1059696 SpawnedHandle=1073845
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=1059812 SpawnIndex=2 SpawnLocation=1059745 SpawnedHandle=1073846
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=0 SpawnIndex=2 SpawnLocation=1059780 SpawnedHandle=1073847
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=1061166 SpawnIndex=2 SpawnLocation=1060973 SpawnedHandle=1073848
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=1071058 SpawnIndex=1 SpawnLocation=1071021 SpawnedHandle=1073849
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=1071061 SpawnIndex=1 SpawnLocation=1070965 SpawnedHandle=1073850
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=1070341 SpawnIndex=1 SpawnLocation=1070315 SpawnedHandle=1073851
+[script] [rando]	RANDO-DISCOVER	SpawnerSpawnEvent	SpawnFactory=1061179 SpawnIndex=1 SpawnLocation=1061031 SpawnedHandle=1073852
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2112646
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2111355
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2111369
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2111365
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2111359
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2111373
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2111351
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2111347
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2111333
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2111325
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2111345
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2111327
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2128448
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2128452
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2111343
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2111363
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2111339
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2111341
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2109667
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2111371
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2111321
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2111335
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2111323
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2111357
+[script] [rando]	RANDO-OMEGA	item handle 2135976: GameGeneralItem size=1104 at 261952337F0; its first bytes:	F8 04 E1 57 F6 7F 00 00 00 00 00 00 00 00 00 00 00 E9 D7 36 62 02 00 00 00 00 80 3F A8 97 20 00 FF FF FF FF 00 01 00 00 FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF 00 00 00 00 00 00 00 00 60 09 E1 57 F6 7F 00 00 0F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 1E 9B FD 68 2F 5F F5 1A B4 F9 0D BD 2C 7A 7A A3
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2111331
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2111337
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2111361
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2128450
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2111329
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2109671
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2111367
+[script] [rando]	RANDO-OMEGA	item handle 2135977: GameGeneralItem size=1104 at 2619523AB50; its first bytes:	F8 04 E1 57 F6 7F 00 00 00 00 00 00 00 00 00 00 C0 EC D7 36 62 02 00 00 00 00 80 3F A9 97 20 00 FF FF FF FF 00 01 00 00 FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF 00 00 00 00 00 00 00 00 60 09 E1 57 F6 7F 00 00 0F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 BE 72 7D 43 2C B0 DA 8E C2 E3 92 FD 5B 32 E5 87
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2109686
+[script] [rando]	RANDO-SHOP	PROBE vendor config	AE5CE1E22662E244	VendorConfig	fields:	ID number=1.256416542188e+19 | IdleVOTriggerTime number=20.0 | PurchaseWeaponHoldTime number=1.0 | TabChangeDelayDuration number=0.60000002384186 | Type number=0 | UpgradeCellHeight number=62.0 | UpgradeCellHoldTime number=0.5 | UpgradeCellWidth number=53.0 | UpgradeCellYOffset number=31.0 | _type string=VendorConfig
+[script] [rando]	RANDO-SHOP	STATE frame 1920 load 6: looking for the vendor (weapon config lookups 0 pending) | seed shop mode shuffle, slots yes, shop_runtime true
+[script] [rando]	RANDO-ENEMIES	CHANGED factory Templates 81491001FC79D0E2 (actor 1062333, variable 1310): enm_neo_nefarious_swarmer -> enm_thugs4less_robomutt [template 1048831 uid F00DECB6E2A50000 from global resident template; enemy_compat = max: not combat-verified yet, watched (logged only)]
+[script] [rando]	RANDO-ENEMIES	CHANGED factory Templates AFFD4CF93C821158 (actor 1062336, variable 1832): enm_neo_nefarious_melee -> enm_thugs4less_grenadier [template 1048810 uid F00D8CE627470000 from global resident template; enemy_compat = max: not combat-verified yet, watched (logged only)]
+[script] [rando]	RANDO-ENEMIES	CHANGED factory Templates D4B47A9CDDEE561B (actor 1062337, variable 1807): enm_neo_nefarious_swarmer -> enm_pirate_shingle_q4b [template 1048826 uid F00D65C901F40000 from global resident template; enemy_compat = max: not combat-verified yet, watched (logged only)]
+[script] [rando]	RANDO-ENEMIES	CHANGED factory Templates D5A78771A3A103EB (actor 1062338, variable 937): enm_neo_nefarious_shooter -> enm_pirate_robot_melee [template 1048823 uid F00D3BBB89EF0000 from global resident template; enemy_compat = max: not combat-verified yet, watched (logged only)]
+[script] [rando]	RANDO-ENEMIES	scan 2 on nefarious_city: 46 spawner variable(s) (46 new): 46 factory Templates, 0 node Template, 0 node Template group; 29 enemy kind(s) known here; template actors asked before a spawn: 0, answered 0
+[script] [rando]	RANDO-OMEGA	item handle 2135978: GameGeneralItem size=1104 at 261952511B0; its first bytes:	F8 04 E1 57 F6 7F 00 00 00 00 00 00 00 00 00 00 00 E9 D7 36 62 02 00 00 00 00 80 3F AA 97 20 00 FF FF FF FF 00 01 00 00 FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF 00 00 00 00 00 00 00 00 60 09 E1 57 F6 7F 00 00 0F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 D4 01 60 77 D9 51 C1 F3 8D 0D 14 70 62 01 2B 9D
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2111353
+[script] [rando]	RANDO-OMEGA	item handle 2135979: GadgetSwingshotItem size=1112 at 26195251610; its first bytes:	18 06 E1 57 F6 7F 00 00 00 00 00 00 00 00 00 00 C0 EC D7 36 62 02 00 00 00 00 80 3F AB 97 20 00 FF FF FF FF 00 01 00 00 FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF 00 00 00 00 00 00 00 00 60 09 E1 57 F6 7F 00 00 0F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 74 EB 20 84 C4 84 60 2C AB 70 EE 50 98 71 2D BB
+[script] [rando]	RANDO-SHOP	weapon configs in memory: 20 of 20 weapons asked for (the rest are not loaded)
+[script] [rando]	RANDO-ERROR armor:	scripts\13_rando_armor.lua:69: ran past the 8 ms frame budget
+[script] [rando]	RANDO-OMEGA	weapon items: reading the scene's component index (62719 components)
+[script] [rando]	RANDO-ENEMIES	scan 6 on nefarious_city: 62 spawner variable(s) (16 new): 46 factory Templates, 14 node Template, 2 node Template group; 29 enemy kind(s) known here; template actors asked before a spawn: 8, answered 0
+[script] [rando]	RANDO-TRAVEL	checkpoint catalog:	corson_v 116=CHK_DEMO_START, nefarious_city 90=CHK_NEFCITY_START, sargasso 112=CHK_SARG_GELFACTORY_LANDINGPAD, scarstu 56=CHK_ZURK_LANDING_SHIP, savali 60=CHK_SAV_01_START, blizar_prime 109=CHK_BLIZAR_A_LANDINGPAD, torren_iv 55=CHK_MOL_START, cordelion 45=CHK_CORD_A_START, ardolis 46=CHK_ARD_START, viceron 52=CHK_ZORDOOM_START
+[script] [rando]	RANDO-SHOP	vendor AE5CE1E22662E244 at 0000026191AC9F20: 20 weapon slots, 19 changed (element 0xF8 bytes, Item at +0x14 as an item id, array of 21 at +0x48) - burst_pistol->burst_pistol (kept) shatterbomb->CLOSED enforcer->bouncer mr_fungi->pixelizer negatron_collider->topiary_sprinkler topiary_sprinkler->ricochet ricochet->lightning_rod lightning_rod->mr_fungi drillhound->negatron_collider void_repulser->enforcer glove_of_doom->CLOSED buzz_blades->CLOSED cold_snap->CLOSED bombardier->CLOSED warmonger->CLOSED blackhole_storm->CLOSED headhunter->CLOSED ryno_8->CLOSED pixelizer->CLOSED bouncer->CLOSED
+[script] [rando]	RANDO-NOTIFY	Randomizer: Ms. Zurkon's 8 weapon slots sell this seed's weapons (11 slots closed: those weapons are rewards)
+[script] [rando]	RANDO-SHOP	EVIDENCE field +0x08 (u32; 1 of 21 entries hold 91AD1C80; the others as index:value): 0:91ADC810 1:91ADC840 2:91ADC870 3:91ADC8A0 4:91ADC8D0 6:91ADC900 7:91ADC960 8:91ADC9C0 9:91ADC9F0 10:91ADCA20 11:91ADCA80 12:91ADCAE0 13:91ADCB10 14:91ADCB70 15:91ADCBA0 16:91ADCC00 17:91ADCC60 18:91ADCCC0 19:91ADCCF0 20:91ADCD20
+[script] [rando]	RANDO-SHOP	EVIDENCE field +0x10 (u32; 5 of 21 entries hold 0000002B; the others as index:value): 0:0000002D 1:0000002E 2:0000002E 3:0000002A 4:0000002C 5:00000030 6:0000002A 7:0000002E 8:0000002A 10:0000002F 11:0000002C 12:0000002D 13:0000002E 16:0000002C 17:00000026 19:00000029
+[script] [rando]	RANDO-SHOP	EVIDENCE field +0x20 (u32; 3 of 21 entries hold 00000001; the others as index:value): 1:000004E2 2:000004E2 3:00000BB8 4:00001388 5:00000FA0 6:00001964 7:00001F40 8:00002710 9:0000445C 10:000057E4 11:00006B6C 12:00004E20 13:000061A8 14:00007530 15:000088B8 16:00009C40 17:00000000 20:00000000
+[script] [rando]	RANDO-SHOP	EVIDENCE field +0x28 (u32; 2 of 21 entries hold 00000000; the others as index:value): 0:91ADA7E0 1:91ADA810 2:91ADA840 3:91ADA880 4:91ADA890 5:91ADA8D0 6:91AD8DB0 7:91AD8DF8 8:91AD8E40 9:91ADA900 10:91ADA930 11:91ADA950 12:91ADA970 13:91AD8FC0 14:91AD9008 15:91AD9050 16:91AD90B0 17:91ADE7F8 18:91ADE808
+[script] [rando]	RANDO-SHOP	EVIDENCE field +0x2C (u32; 19 of 21 entries hold 00000261; the others as index:value): 19:00000000 20:00000000
+[script] [rando]	RANDO-SHOP	EVIDENCE field +0x30 (u32; 4 of 21 entries hold 00000000; the others as index:value): 0:00000009 1:00000009 2:00000009 3:00000009 4:0000000E 5:0000000E 6:00000017 7:00000017 8:00000014 9:0000000A 10:0000000A 11:0000000A 12:0000000A 13:00000016 14:00000017 15:00000014 16:00000014
+[script] [rando]	RANDO-SHOP	EVIDENCE field +0x34 (u32; 4 of 21 entries hold 00000000; the others as index:value): 0:3B9C8D12 1:3B9C8D12 2:3B9C8D12 3:3B9C8D12 4:16A1B55A 5:16A1B55A 6:59C78DD6 7:59C78DD6 8:B1D2D999 9:88376532 10:54038DCA 11:54038DCA 12:88376532 13:27F7973E 14:7A6010A7 15:C3EC3320 16:C3EC3320
+[script] [rando]	RANDO-SHOP	EVIDENCE field +0x38 (u32; 2 of 21 entries hold 00000000; the others as index:value): 0:91AD8C60 1:91AD8CA8 2:91AD8CF0 3:91AD8D08 4:91AD6EA0 5:91AD6EC0 6:91AD6F00 7:91ADC990 8:91AD6F60 9:91AD8EA0 10:91AD8EB8 11:91ADCAB0 12:91AD6FC0 13:91AD8F78 14:91AD9020 15:91ADCBD0 16:91ADCC30 17:91ADCC90 18:91ADE810
+[script] [rando]	RANDO-SHOP	EVIDENCE field +0x3C (u32; 19 of 21 entries hold 00000261; the others as index:value): 19:00000000 20:00000000
+[script] [rando]	RANDO-SHOP	EVIDENCE field +0x40 (u32; 4 of 21 entries hold 00000021; the others as index:value): 0:00000012 1:00000012 2:00000012 3:00000017 4:00000019 5:0000001F 6:0000001A 8:00000019 9:00000014 10:00000017 11:00000024 12:0000001A 13:00000016 14:00000013 18:00000000 19:00000000 20:00000000
+[script] [rando]	RANDO-SHOP	EVIDENCE field +0x44 (u32; 3 of 21 entries hold 00000000; the others as index:value): 0:DF8D192D 1:DF8D192D 2:DF8D192D 3:BDCEC252 4:41F8F57F 5:4970CC23 6:065DA82D 7:882BBA79 8:511C7A64 9:F414BBBF 10:353F05DA 11:B3FE7771 12:36BA72AD 13:0D962C44 14:E77FDA9D 15:D44E3C1A 16:D44E3C1A 17:706F1D7B
+[script] [rando]	RANDO-SHOP	EVIDENCE field +0x48 (u32; 1 of 21 entries hold 00000000; the others as index:value): 0:91ADA7F0 1:91ADA820 2:91ADA850 3:91ADA870 4:91ADA8A0 5:91AD8D68 6:91AD8DC8 7:91AD8E10 8:91AD8E58 9:91ADA910 10:91ADA940 11:91AD8F18 12:91AD8F48 13:91AD8FA8 14:91AD8FF0 15:91AD7000 16:91AD9080 17:91ADA9D0 18:91ADE820 20:91ADAA00
+[script] [rando]	RANDO-SHOP	EVIDENCE field +0x4C (u32; 20 of 21 entries hold 00000261; the others as index:value): 19:00000000
+[script] [rando]	RANDO-SHOP	EVIDENCE field +0x50 (u32; 4 of 21 entries hold 00000009; the others as index:value): 3:0000000E 4:0000000E 5:00000017 6:00000017 7:00000014 8:00000014 9:0000000A 10:0000000A 11:00000016 12:00000017 13:00000014 14:00000014 15:00000019 16:00000016 17:0000000E 18:00000000 19:00000000
+[script] [rando]	RANDO-SHOP	EVIDENCE field +0x54 (u32; 4 of 21 entries hold 3B9C8D12; the others as index:value): 3:16A1B55A 4:16A1B55A 5:59C78DD6 6:59C78DD6 7:B1D2D999 8:B1D2D999 9:88376532 10:54038DCA 11:27F7973E 12:7A6010A7 13:C3EC3320 14:C3EC3320 15:DCC9E242 16:4DF24B14 17:36F22E05 18:00000000 19:00000000
+[script] [rando]	RANDO-SHOP	EVIDENCE field +0x58 (u32; 1 of 21 entries hold 00000000; the others as index:value): 0:91AD8C48 1:91AD8C90 2:91AD8CD8 3:91AD6E60 4:91AD6E80 5:91AD6EE0 6:91ADC930 7:91AD6F20 8:91AD6F40 9:91AD6F80 10:91ADCA50 11:91AD8F00 12:91AD8F60 13:91ADCB40 14:91AD6FE0 15:91AD7020 16:91AD9098 17:91ADA9C0 18:91ADE818 20:91AD9110
+[script] [rando]	RANDO-SHOP	EVIDENCE field +0x5C (u32; 20 of 21 entries hold 00000261; the others as index:value): 19:00000000
+[script] [rando]	RANDO-SHOP	EVIDENCE field +0x60 (u32; 4 of 21 entries hold 00000012; the others as index:value): 3:00000019 4:0000001F 5:0000001A 6:00000021 7:00000019 8:0000001A 9:0000001A 10:00000024 11:00000016 12:00000013 13:00000021 14:00000019 15:0000001A 16:00000015 17:0000000E 18:00000000 19:00000000
+[script] [rando]	RANDO-SHOP	EVIDENCE field +0x64 (u32; 4 of 21 entries hold DF8D192D; the others as index:value): 3:41F8F57F 4:4970CC23 5:065DA82D 6:882BBA79 7:511C7A64 8:09F4A00C 9:36BA72AD 10:B3FE7771 11:0D962C44 12:E77FDA9D 13:D44E3C1A 14:2AB1F47E 15:2F951CDF 16:CD987468 17:A1E48266 18:00000000 19:00000000
+[script] [rando]	RANDO-SHOP	EVIDENCE field +0x68 (u32; 20 of 21 entries hold 00000001; the others as index:value): 17:00000000
+[script] [rando]	RANDO-SHOP	EVIDENCE field +0x6C (u32; 1 of 21 entries hold 00000000; the others as index:value): 0:00000045 1:00000046 2:00000049 3:0000004A 4:0000004B 5:00000047 6:0000004C 7:0000004D 8:0000004E 9:0000004F 10:00000050 11:00000052 12:00000051 13:00000053 14:00000054 15:00000055 16:00000056 17:00000057 18:00000048 19:00000058
+[script] [rando]	RANDO-SHOP	EVIDENCE field +0x70 (u32; 3 of 21 entries hold 00009C40; the others as index:value): 3:0000C350 4:0000EA60 5:000124F8 6:00014C08 7:000186A0 8:000249F0 9:00030D40 10:000493E0 11:00057E40 12:00053020 13:00061A80 14:0007A120 15:000AAE60 16:000DBBA0 17:000F4240 18:0000AFC8 19:0000D6D8 20:00000001
+[script] [rando]	RANDO-SHOP	EVIDENCE field +0x78 (u32; 18 of 21 entries hold 00000000; the others as index:value): 18:00000001 19:00000001 20:00000100
+[script] [rando]	RANDO-SHOP	EVIDENCE field +0x88 (u32; 1 of 21 entries hold 91AD03A0; the others as index:value): 1:91AD8C78 2:91AD8CC0 3:91ADA860 4:91AD8D38 5:91ADA8C0 6:91AD8D80 7:91AD8DE0 8:91AD8E28 9:91AD8E70 10:91ADA920 11:91AD8EE8 12:91AD8F30 13:91ADA980 14:91AD8FD8 15:91AD9038 16:91AD9068 17:91AD90C8 18:91AD90E0 19:91AD90F8 20:91ADE838
+[script] [rando]	RANDO-SHOP	EVIDENCE field +0x90 (u32; 9 of 21 entries hold 00000010; the others as index:value): 0:00000013 2:00000011 3:0000000F 5:0000000F 7:00000013 9:00000011 10:0000000F 11:00000013 13:0000000F 15:00000013 18:00000011 20:00000007
+[script] [rando]	RANDO-SHOP	EVIDENCE field +0x94 (u32; 4 of 21 entries hold 086A23F1; the others as index:value): 0:A1194FAF 2:0AFA232D 3:6F57814B 4:FBFDFF41 5:6F57814B 7:A1194FAF 8:9B6C0C94 9:0AFA232D 10:6F57814B 11:A1194FAF 13:6F57814B 14:9B6C0C94 15:A1194FAF 16:FBFDFF41 17:9B6C0C94 18:0AFA232D 20:0A8BDE3E
+[script] [rando]	RANDO-SHOP	EVIDENCE field +0x98 (u32; 1 of 21 entries hold 91A5C768; the others as index:value): 1:91A5C770 2:91A5C778 3:91ADE780 4:91ADE788 5:91ADE790 6:91ADE798 7:91ADE7A0 8:91ADE7A8 9:91ADE7B0 10:91ADE7B8 11:91ADE7C0 12:91ADE7C8 13:91ADE7D0 14:91ADE7D8 15:91ADE7E0 16:91ADE7E8 17:91ADE7F0 18:91ADE800 19:91ADE828 20:91ADE830
+[script] [rando]	RANDO-SHOP	EVIDENCE field +0xB4 (u32; 4 of 21 entries hold 00000004; the others as index:value): 0:00000002 1:00000006 3:00000002 4:00000006 5:00000000 7:00000003 8:00000008 9:00000005 12:00000000 13:00000005 14:00000009 15:00000003 16:00000007 17:0000000A 18:00000005 19:00000008 20:0000000A
+[script] [rando]	RANDO-SHOP	EVIDENCE field +0xC4 (u32; 9 of 21 entries hold 00000002; the others as index:value): 0:00000008 2:00000006 3:00000006 6:00000006 7:00000008 9:00000004 11:00000008 12:00000004 13:00000006 15:0000000A 18:00000004 20:00000008
+[script] [rando]	RANDO-SHOP	EVIDENCE field +0xD4 (u32; 7 of 21 entries hold 00000004; the others as index:value): 0:00000008 1:00000006 4:0000000A 5:00000006 6:00000008 7:00000006 8:00000008 11:00000008 13:00000008 14:00000008 15:00000008 16:0000000A 17:00000006 20:00000005
+[script] [rando]	RANDO-SHOP	EVIDENCE field +0xE4 (u32; 9 of 21 entries hold 0000000A; the others as index:value): 0:00000005 1:00000004 2:00000006 5:00000008 7:00000006 8:00000006 10:00000006 13:00000008 14:00000008 18:00000006 19:00000006 20:00000003
+[script] [rando]	RANDO-SHOP	EVIDENCE field +0xE8 (u32; 1 of 21 entries hold 91AD6FA0; the others as index:value): 0:91ADA7D0 1:91ADA800 2:91ADA830 3:91AD8D20 4:91AD8D50 5:91ADA8B0 6:91AD8D98 7:91ADA8E0 8:91ADA8F0 9:91AD8E88 10:91AD8ED0 12:91ADA960 13:91AD8F90 14:91ADA990 15:91ADA9A0 16:91AD7040 17:91ADA9B0 18:91ADA9E0 19:91ADA9F0 20:91AD9128
+[script] [rando]	RANDO-SHOP	EVIDENCE field +0xF0 (u32; 7 of 21 entries hold 0000000D; the others as index:value): 0:0000000E 3:00000012 4:00000015 5:0000000E 6:00000015 7:0000000E 9:00000011 10:00000012 11:0000001B 12:0000000E 13:00000012 15:0000000E 16:00000019 20:00000013
+[script] [rando]	RANDO-SHOP	EVIDENCE field +0xF4 (u32; 7 of 21 entries hold 52BAC435; the others as index:value): 0:7BDF7C80 3:FD05956E 4:B96197E9 5:6724D3A4 6:F9672914 7:6724D3A4 9:3FF185B9 10:FD05956E 11:F20E6193 12:6724D3A4 13:FD05956E 15:7BDF7C80 16:360A2187 20:74D1BB6E
+[script] [rando]	RANDO-SHOP	EVIDENCE 1 entries sell something this kit's registry does not know (index:item id; left as they are): 20:98B40775F2285AFE
+[script] [rando]	RANDO-SHOP	EVIDENCE element of the pistol slot burst_pistol (index 0, 248 bytes from the element start):	98 ED 07 58 F6 7F 00 00 10 C8 AD 91 61 02 00 00 2D 00 00 00 C3 7E 5E 4F 99 B3 3F B3 00 00 00 00 01 00 00 00 00 00 00 00 E0 A7 AD 91 61 02 00 00 09 00 00 00 12 8D 9C 3B 60 8C AD 91 61 02 00 00 12 00 00 00 2D 19 8D DF F0 A7 AD 91 61 02 00 00 09 00 00 00 12 8D 9C 3B 48 8C AD 91 61 02 00 00 12 00 00 00 2D 19 8D DF 01 00 00 00 45 00 00 00 40 9C 00 00 00 00 00 00 00 00 00 00 00 00 00 00 28 ED 07 58 F6 7F 00 00 A0 03 AD 91 61 02 00 00 13 00 00 00 AF 4F 19 A1 68 C7 A5 91 61 02 00 00 04 00 00 00 41 6F 32 EF B8 EC 07 58 F6 7F 00 00 00 00 00 00 02 00 00 00 B8 EC 07 58 F6 7F 00 00 01 00 00 00 08 00 00 00 B8 EC 07 58 F6 7F 00 00 02 00 00 00 08 00 00 00 B8 EC 07 58 F6 7F 00 00 03 00 00 00 05 00 00 00 D0 A7 AD 91 61 02 00 00 0E 00 00 00 80 7C DF 7B
+[script] [rando]	RANDO-SHOP	EVIDENCE element of the closed slot shatterbomb (index 1, 248 bytes from the element start):	98 ED 07 58 F6 7F 00 00 40 C8 AD 91 61 02 00 00 2E 00 00 00 1D D3 47 C6 0B 94 67 AC 00 00 00 00 E2 04 00 00 00 00 00 00 10 A8 AD 91 61 02 00 00 09 00 00 00 12 8D 9C 3B A8 8C AD 91 61 02 00 00 12 00 00 00 2D 19 8D DF 20 A8 AD 91 61 02 00 00 09 00 00 00 12 8D 9C 3B 90 8C AD 91 61 02 00 00 12 00 00 00 2D 19 8D DF 01 00 00 00 46 00 00 00 40 9C 00 00 00 00 00 00 00 00 00 00 00 00 00 00 28 ED 07 58 F6 7F 00 00 78 8C AD 91 61 02 00 00 10 00 00 00 F1 23 6A 08 70 C7 A5 91 61 02 00 00 04 00 00 00 41 6F 32 EF B8 EC 07 58 F6 7F 00 00 00 00 00 00 06 00 00 00 B8 EC 07 58 F6 7F 00 00 01 00 00 00 02 00 00 00 B8 EC 07 58 F6 7F 00 00 02 00 00 00 06 00 00 00 B8 EC 07 58 F6 7F 00 00 03 00 00 00 04 00 00 00 00 A8 AD 91 61 02 00 00 0D 00 00 00 35 C4 BA 52
+[script] [rando]	RANDO-SHOP	EVIDENCE element of the open slot enforcer (index 2, 248 bytes from the element start):	98 ED 07 58 F6 7F 00 00 70 C8 AD 91 61 02 00 00 2E 00 00 00 93 E7 B9 3F 45 12 86 9B 00 00 00 00 E2 04 00 00 00 00 00 00 40 A8 AD 91 61 02 00 00 09 00 00 00 12 8D 9C 3B F0 8C AD 91 61 02 00 00 12 00 00 00 2D 19 8D DF 50 A8 AD 91 61 02 00 00 09 00 00 00 12 8D 9C 3B D8 8C AD 91 61 02 00 00 12 00 00 00 2D 19 8D DF 01 00 00 00 49 00 00 00 40 9C 00 00 00 00 00 00 00 00 00 00 00 00 00 00 28 ED 07 58 F6 7F 00 00 C0 8C AD 91 61 02 00 00 11 00 00 00 2D 23 FA 0A 78 C7 A5 91 61 02 00 00 04 00 00 00 41 6F 32 EF B8 EC 07 58 F6 7F 00 00 00 00 00 00 04 00 00 00 B8 EC 07 58 F6 7F 00 00 01 00 00 00 06 00 00 00 B8 EC 07 58 F6 7F 00 00 02 00 00 00 04 00 00 00 B8 EC 07 58 F6 7F 00 00 03 00 00 00 06 00 00 00 30 A8 AD 91 61 02 00 00 0D 00 00 00 35 C4 BA 52
+[script] [rando]	RANDO-SHOP	vendor AE5CE1E22662E244: Price at +0x20 (u32, 16 slots held their own price): enforcer=1250 mr_fungi=3000 negatron_collider=4000 topiary_sprinkler=6500 ricochet=8000 lightning_rod=3000 drillhound=5000 void_repulser=1250 glove_of_doom=22500 buzz_blades=27500 cold_snap=20000 bombardier=25000 warmonger=30000 blackhole_storm=35000 headhunter=40000
+[script] [rando]	RANDO-SHOP	vendor AE5CE1E22662E244: search done after 179 frames
+[script] [rando]	RANDO-SHOP	VERIFY vendor AE5CE1E22662E244, 180 frames after the write: 19 of 19 slots still hold the seed's weapon
+[script] [rando]	RANDO-SHOP	helper: config manager at 00007FF65A1EBFE0 (exe +0x52EBFE0, rivet_hook's signature matched 1x)
+[script] [rando]	RANDO-CAMPAIGN mission helper:	ready (rando_give.dll v4, mission code matches this exe)
+[script] [rando]	RANDO-CAMPAIGN mission system 2: MIS_INTRO is active (done)
+[script] [rando]	RANDO-DISCOVER	ObjectiveStateChangedEvent	MissionName=MIS_INTRO ObjectiveName=OBJ_INTRO_PROLOGUE ObjectiveState=2
+[script] [rando]	RANDO-DISCOVER	ObjectiveStateChangedEvent	MissionName=MIS_INTRO ObjectiveName=OBJ_INTRO_PARADE_START_CINE ObjectiveState=1
+[script] [rando]	NEW GAME (the prologue started): seed torren-kit-zurkie-527 is left behind - a new random seed ryno-sargasso-ardolis-786
+[script] [rando]	RANDO-REAL	new game: delivery state cleared
+[script] [rando]	RANDO-SEED the seed is dropped: a New Game gets a new random seed (new_game_new_seed)
+[script] [rando]	RANDO-SEED generating seed	ryno-sargasso-ardolis-786	(new game: a new random seed)
+[script] [rando]	RANDO-NOTIFY	Randomizer: new game - making a NEW random seed
+[script] [rando]	RANDO-DISCOVER	PlanetChangedEvent	NewPlanetName=Malinon OldPlanetName=NefCity
+[script] [rando]	RANDO-SHOP	VENDOR-EVIDENCE	DialogStartedEvent ComponentId=41959 EventLocatorHash=0 Frame=2537 LineIndex=0 LocalizationTag=3554258818 PlayCountId=0 RequireActivated=1 SenderHandle=1073500 SoundEventId=150599273 SoundEventName=QWRK_CORV_GP1_CINE_PARADE_INTRO_001 SourceAnimDriverHandle=0 SourceAnimDriverNameHash=0 TrackedNameHash=0 UniqueId=32001
+[script] [rando]	RANDO-SETTINGS	omega_early: 5 of the 5 early locations that would give Bolts or Raritanium hold an Omega version (Gold Bolts, Spybots, Lorbs and the early weapons keep their items)
+[script] [rando]	RANDO-SETTINGS	weapon quota (2 per planet's missions, 2 per planet's collectibles): 14 moved, 8 also sold by Ms. Zurkon, 0 of her slots closed (1 checked moves)
+[script] [rando]	RANDO-SETTINGS	raritanium rewards scaled down to the raritanium_budget of 2000 (they would have given 7450)
+[script] [rando]	RANDO-SEED ready	ryno-sargasso-ardolis-786	5fa9c531e3f6	preset balanced	attempt 1
+[script] [rando]	RANDO-SEED share code	RA10|ryno-sargasso-ardolis-786|balanced|distribution=goldbolts_first,omega_early=true,travel_lock=true,weapon_xp=true
+[script] [rando]	RANDO-HUB	new game: the parade plays until Ratchet has his wrench and the parade hands him back, then Nefarious City
+[script] [rando]	NEW GAME: seed ryno-sargasso-ardolis-786 (5fa9c531e3f6) replaces torren-kit-zurkie-527 (the prologue started)
+[script] [rando]	received Hoverboots
+[script] [rando]	received Map-O-Matic
+[script] [rando]	received Ricochet
+[script] [rando]	received Negatron Collider
+[script] [rando]	received Box Breaker
+[script] [rando]	seed started: ryno-sargasso-ardolis-786 (5fa9c531e3f6), run 1
+[script] [rando]	RANDO-NOTIFY	Randomizer start: Hoverboots, Map-O-Matic, Ricochet, Negatron Collider, Box Breaker
+[script] [rando]	RANDO-SETTINGS weapon XP x20 (weapon_xp_gain)
+[script] [rando]	RANDO-NOTIFY	Randomizer: new game - NEW seed ryno-sargasso-ardolis-786
+[script] [rando]	RANDO-SEED replaying 6 event(s) that came in while generating (3 kept in full; dropped: none)
+[script] [rando]	RANDO-ENEMIES	put back (planet Malinon): factory Templates 81491001FC79D0E2: nothing to write (the level it was on is unloaded)
+[script] [rando]	RANDO-ENEMIES	put back (planet Malinon): factory Templates AFFD4CF93C821158: nothing to write (the level it was on is unloaded)
+[script] [rando]	RANDO-ENEMIES	put back (planet Malinon): factory Templates D4B47A9CDDEE561B: nothing to write (the level it was on is unloaded)
+[script] [rando]	RANDO-ENEMIES	put back (planet Malinon): factory Templates D5A78771A3A103EB: nothing to write (the level it was on is unloaded)
+[script] [rando]	RANDO-ENEMIES	4 changed spawner(s) put back: planet Malinon
+[script] [rando]	RANDO-ENEMIES	level summary (planet NefCity): 62 spawner variable(s), 4 changed (0 still), budget retries 6 | session factory: on, 4 changed, 0 replaced, 0 original, 0 other | template: on, 0 changed, 0 replaced, 0 original, 0 other | group: on, 0 changed, 0 replaced, 0 original, 0 other
+[script] [rando]	RANDO-PLANET	Malinon	corson_v	rewards unlocked
+[script] [rando]	RANDO-NOTIFY	Randomizer V5.1 - seed ryno-sargasso-ardolis-786 (5fa9c531e3f6)
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE POOL: resident 26 | walker 21 | flyer 5 | turret 0 | compatibility max | movement mixed
+[script] [rando]	RANDO-DISCOVER	ObjectiveStateChangedEvent	MissionName=MIS_INTRO ObjectiveName=OBJ_INTRO_PARADE_START_CINE ObjectiveState=2
+[script] [rando]	RANDO-DISCOVER	ObjectiveStateChangedEvent	MissionName=MIS_INTRO ObjectiveName=OBJ_INTRO_PARADE_START ObjectiveState=1
+[script] [rando]	RANDO-REAL	sent	box_breaker	configs/equipment/gdgt_boxbreaker_item.config	9F87252AB8F3CF6C	via rando_give.dll	request 23	target hero	
+[script] [rando]	RANDO-REAL	confirmed	box_breaker	via	native	after	0	frames	
+[script] [rando]	RANDO-NOTIFY	Added to your inventory: Box Breaker
+[script] [rando]	RANDO-DISCOVER	GadgetItemAddedEvent	ConfigTypeHash=2861803654 InventoryHandle=2135659 ItemHandle=2168229
+[script] [rando]	RANDO-GADGET	box_breaker
+[script] [rando]	RANDO-REAL	sent	hoverboots	configs/equipment/gdgt_hoverboots_item.config	842E8D8EFE349E00	via rando_give.dll	request 24	target hero	
+[script] [rando]	RANDO-REAL	confirmed	hoverboots	via	native	after	0	frames	
+[script] [rando]	RANDO-NOTIFY	Added to your inventory: Hoverboots
+[script] [rando]	RANDO-DISCOVER	GadgetItemAddedEvent	ConfigTypeHash=2681061161 InventoryHandle=2135599 ItemHandle=2168230
+[script] [rando]	RANDO-GADGET	hoverboots
+[script] [rando]	RANDO-ARMOR	baseline: 0 armor piece(s) owned before this seed - they do not count
+[script] [rando]	RANDO-OMEGA	weapon items: reading the scene's component index (15505 components)
+[script] [rando]	RANDO-REAL	sent	map_o_matic	configs/equipment/gdgt_mapomatic_item.config	9AB06529F129A923	via rando_give.dll	request 25	target hero	
+[script] [rando]	RANDO-REAL	confirmed	map_o_matic	via	native	after	0	frames	
+[script] [rando]	RANDO-NOTIFY	Added to your inventory: Map-O-Matic
+[script] [rando]	RANDO-DISCOVER	GadgetItemAddedEvent	ConfigTypeHash=597851141 InventoryHandle=2135659 ItemHandle=2168240
+[script] [rando]	RANDO-GADGET	map_o_matic
+[script] [rando]	RANDO-REAL	sent	weapon:negatron_collider	configs/equipment/wpn_kamehameha_item.config	BEFC4010377C182D	via rando_give.dll	request 26	target hero	
+[script] [rando]	RANDO-DISCOVER	InventoryChangedEvent	Actor=1072446 Component=2135660
+[script] [rando]	RANDO-REAL	direct delivery: message sent to	1	actor(s) for	weapon:negatron_collider
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2192113
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2192105
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2192109
+[script] [rando]	RANDO-DISCOVER	CheckpointTriggeredEvent	CheckpointHash=934271974 Loaded=true
+[script] [rando]	RANDO-TRAVEL	RANDO-CHECKPOINT	CHK_MALINON_INTRO_PARADE_START	hash 934271974	on	corson_v
+[script] [rando]	RANDO-ENEMIES	level summary (planet Malinon): 0 spawner variable(s), 0 changed (0 still), budget retries 6 | session factory: on, 4 changed, 0 replaced, 0 original, 0 other | template: on, 0 changed, 0 replaced, 0 original, 0 other | group: on, 0 changed, 0 replaced, 0 original, 0 other
+[script] [rando]	RANDO-ENEMIES	level detail: no node spawner considered | SpawnFactory-0 spawns tied to nothing 0 | deaths seen 0 (of our bots 0), bots gone 0 | stalls 0 | jobs dropped 0 | spawns given up 0 | spawn points indexed 0 | species Amoeboids, Goons-4-Less, Indigenous Alien Spitter, Indigenous Crab, Indigenous Puffoid Blizar, Indigenous Sandshark, Nefarious troopers, Pirates, Ratchet, Sargasso Wasp
+[script] [rando]	RANDO-ENEMIES	COVERAGE (session): spawn events observed 0, eligible hostile 0 | replaced 0 of 0 | original despite a change 0, something else 0, not changed 0 of 0 (late discovery 0, unknown kind 0, untied 0, EXCLUDED on purpose 0) | changes written 4, read back 4, write failed 0 | replaced bots seen dead 0 of 0 | changed spawners stopped 0 | replacement kinds quarantined 0
+[script] [rando]	RANDO-ENEMIES	COVERAGE by planet:  | by family:  | by encounter: 
+[script] [rando]	RANDO-ENEMIES	checkpoint load: 0 change(s) and 26 enemy kind(s) kept until the level shows it is the same scene
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2192099
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2177917
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE POOL: resident 26 | walker 21 | flyer 5 | turret 0 | compatibility max | movement mixed
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2192097
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2192101
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2192107
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2192103
+[script] [rando]	RANDO-SHOP	VENDOR-EVIDENCE	DialogStartedEvent ComponentId=94774 EventLocatorHash=0 Frame=2790 LineIndex=0 LocalizationTag=2050394321 PlayCountId=0 RequireActivated=1 SenderHandle=1086668 SoundEventId=1084511763 SoundEventName=QWRK_CORV_GP1_GP_PARADE_037 SourceAnimDriverHandle=0 SourceAnimDriverNameHash=0 TrackedNameHash=0 UniqueId=2213960
+[script] [rando]	RANDO-SHOP	VENDOR-EVIDENCE	DialogStartedEvent ComponentId=104506 EventLocatorHash=0 Frame=2791 LineIndex=0 LocalizationTag=440860634 PlayCountId=0 RequireActivated=1 SenderHandle=1094557 SoundEventId=1232377723 SoundEventName=QWRK_CORV_GP1_GP_PARADE_MULTIEMITTER_037 SourceAnimDriverHandle=0 SourceAnimDriverNameHash=0 TrackedNameHash=0 UniqueId=2213961
+[script] [rando]	RANDO-SHOP	VENDOR-EVIDENCE	DialogStartedEvent ComponentId=104515 EventLocatorHash=0 Frame=2792 LineIndex=0 LocalizationTag=440860634 PlayCountId=0 RequireActivated=1 SenderHandle=1094566 SoundEventId=1232377723 SoundEventName=QWRK_CORV_GP1_GP_PARADE_MULTIEMITTER_037 SourceAnimDriverHandle=0 SourceAnimDriverNameHash=0 TrackedNameHash=0 UniqueId=2213962
+[script] [rando]	RANDO-SHOP	VENDOR-EVIDENCE	DialogStartedEvent ComponentId=104511 EventLocatorHash=0 Frame=2793 LineIndex=0 LocalizationTag=440860634 PlayCountId=0 RequireActivated=1 SenderHandle=1094562 SoundEventId=1232377723 SoundEventName=QWRK_CORV_GP1_GP_PARADE_MULTIEMITTER_037 SourceAnimDriverHandle=0 SourceAnimDriverNameHash=0 TrackedNameHash=0 UniqueId=2213968
+[script] [rando]	RANDO-SHOP	VENDOR-EVIDENCE	DialogStartedEvent ComponentId=104505 EventLocatorHash=0 Frame=2794 LineIndex=0 LocalizationTag=440860634 PlayCountId=0 RequireActivated=1 SenderHandle=1094556 SoundEventId=1232377723 SoundEventName=QWRK_CORV_GP1_GP_PARADE_MULTIEMITTER_037 SourceAnimDriverHandle=0 SourceAnimDriverNameHash=0 TrackedNameHash=0 UniqueId=2213972
+[script] [rando]	RANDO-SHOP	VENDOR-EVIDENCE	DialogStartedEvent ComponentId=94580 EventLocatorHash=0 Frame=2795 LineIndex=0 LocalizationTag=3906218650 PlayCountId=0 RequireActivated=1 SenderHandle=1086663 SoundEventId=4032871995 SoundEventName=SKIDD_CORV_GP1_GP_PARADE_024 SourceAnimDriverHandle=0 SourceAnimDriverNameHash=0 TrackedNameHash=0 UniqueId=2213981
+[script] [rando]	RANDO-SHOP	VENDOR-EVIDENCE	DialogStartedEvent ComponentId=94580 EventLocatorHash=0 Frame=2795 LineIndex=0 LocalizationTag=3906218650 PlayCountId=1 RequireActivated=1 SenderHandle=1086663 SoundEventId=4032871995 SoundEventName=SKIDD_CORV_GP1_GP_PARADE_024 SourceAnimDriverHandle=0 SourceAnimDriverNameHash=0 TrackedNameHash=0 UniqueId=2213982
+[script] [rando]	RANDO-SHOP	VENDOR-EVIDENCE	DialogStartedEvent ComponentId=104505 EventLocatorHash=0 Frame=2795 LineIndex=0 LocalizationTag=440860634 PlayCountId=2 RequireActivated=1 SenderHandle=1094556 SoundEventId=1232377723 SoundEventName=QWRK_CORV_GP1_GP_PARADE_MULTIEMITTER_037 SourceAnimDriverHandle=0 SourceAnimDriverNameHash=0 TrackedNameHash=0 UniqueId=2213983
+[script] [rando]	RANDO-SHOP	VENDOR-EVIDENCE	DialogStartedEvent ComponentId=104515 EventLocatorHash=0 Frame=2795 LineIndex=0 LocalizationTag=440860634 PlayCountId=2 RequireActivated=1 SenderHandle=1094566 SoundEventId=1232377723 SoundEventName=QWRK_CORV_GP1_GP_PARADE_MULTIEMITTER_037 SourceAnimDriverHandle=0 SourceAnimDriverNameHash=0 TrackedNameHash=0 UniqueId=2213984
+[script] [rando]	RANDO-SHOP	VENDOR-EVIDENCE	DialogStartedEvent ComponentId=104506 EventLocatorHash=0 Frame=2795 LineIndex=0 LocalizationTag=440860634 PlayCountId=2 RequireActivated=1 SenderHandle=1094557 SoundEventId=1232377723 SoundEventName=QWRK_CORV_GP1_GP_PARADE_MULTIEMITTER_037 SourceAnimDriverHandle=0 SourceAnimDriverNameHash=0 TrackedNameHash=0 UniqueId=2213985
+[script] [rando]	RANDO-SHOP	VENDOR-EVIDENCE	DialogStartedEvent ComponentId=104506 EventLocatorHash=0 Frame=2796 LineIndex=0 LocalizationTag=725624623 PlayCountId=3 RequireActivated=1 SenderHandle=1094557 SoundEventId=3698040659 SoundEventName=SKIDD_CORV_GP1_GP_PARADE_MULTIEMITTER_02 SourceAnimDriverHandle=0 SourceAnimDriverNameHash=0 TrackedNameHash=0 UniqueId=2213991
+[script] [rando]	RANDO-SHOP	VENDOR-EVIDENCE	DialogStartedEvent ComponentId=104506 EventLocatorHash=0 Frame=2796 LineIndex=0 LocalizationTag=725624623 PlayCountId=4 RequireActivated=1 SenderHandle=1094557 SoundEventId=3698040659 SoundEventName=SKIDD_CORV_GP1_GP_PARADE_MULTIEMITTER_02 SourceAnimDriverHandle=0 SourceAnimDriverNameHash=0 TrackedNameHash=0 UniqueId=2213992
+[script] [rando]	RANDO-SHOP	VENDOR-EVIDENCE	DialogStartedEvent ComponentId=104511 EventLocatorHash=0 Frame=2796 LineIndex=0 LocalizationTag=440860634 PlayCountId=2 RequireActivated=1 SenderHandle=1094562 SoundEventId=1232377723 SoundEventName=QWRK_CORV_GP1_GP_PARADE_MULTIEMITTER_037 SourceAnimDriverHandle=0 SourceAnimDriverNameHash=0 TrackedNameHash=0 UniqueId=2213993
+[script] [rando]	RANDO-SHOP	VENDOR-EVIDENCE	DialogStartedEvent ComponentId=104515 EventLocatorHash=0 Frame=2796 LineIndex=0 LocalizationTag=440860634 PlayCountId=3 RequireActivated=1 SenderHandle=1094566 SoundEventId=1232377723 SoundEventName=QWRK_CORV_GP1_GP_PARADE_MULTIEMITTER_037 SourceAnimDriverHandle=0 SourceAnimDriverNameHash=0 TrackedNameHash=0 UniqueId=2213994
+[script] [rando]	RANDO-SHOP	VENDOR-EVIDENCE	DialogStartedEvent ComponentId=104515 EventLocatorHash=0 Frame=2797 LineIndex=0 LocalizationTag=725624623 PlayCountId=4 RequireActivated=1 SenderHandle=1094566 SoundEventId=3698040659 SoundEventName=SKIDD_CORV_GP1_GP_PARADE_MULTIEMITTER_02 SourceAnimDriverHandle=0 SourceAnimDriverNameHash=0 TrackedNameHash=0 UniqueId=2213996
+[script] [rando]	RANDO-SHOP	VENDOR-EVIDENCE	DialogStartedEvent ComponentId=104515 EventLocatorHash=0 Frame=2797 LineIndex=0 LocalizationTag=725624623 PlayCountId=5 RequireActivated=1 SenderHandle=1094566 SoundEventId=3698040659 SoundEventName=SKIDD_CORV_GP1_GP_PARADE_MULTIEMITTER_02 SourceAnimDriverHandle=0 SourceAnimDriverNameHash=0 TrackedNameHash=0 UniqueId=2213997
+[script] [rando]	RANDO-SHOP	VENDOR-EVIDENCE	DialogStartedEvent ComponentId=104505 EventLocatorHash=0 Frame=2797 LineIndex=0 LocalizationTag=440860634 PlayCountId=4 RequireActivated=1 SenderHandle=1094556 SoundEventId=1232377723 SoundEventName=QWRK_CORV_GP1_GP_PARADE_MULTIEMITTER_037 SourceAnimDriverHandle=0 SourceAnimDriverNameHash=0 TrackedNameHash=0 UniqueId=2213998
+[script] [rando]	RANDO-SHOP	VENDOR-EVIDENCE	DialogStartedEvent ComponentId=104511 EventLocatorHash=0 Frame=2797 LineIndex=0 LocalizationTag=440860634 PlayCountId=3 RequireActivated=1 SenderHandle=1094562 SoundEventId=1232377723 SoundEventName=QWRK_CORV_GP1_GP_PARADE_MULTIEMITTER_037 SourceAnimDriverHandle=0 SourceAnimDriverNameHash=0 TrackedNameHash=0 UniqueId=2213999
+[script] [rando]	RANDO-SHOP	VENDOR-EVIDENCE	DialogStartedEvent ComponentId=104505 EventLocatorHash=0 Frame=2798 LineIndex=0 LocalizationTag=725624623 PlayCountId=5 RequireActivated=1 SenderHandle=1094556 SoundEventId=3698040659 SoundEventName=SKIDD_CORV_GP1_GP_PARADE_MULTIEMITTER_02 SourceAnimDriverHandle=0 SourceAnimDriverNameHash=0 TrackedNameHash=0 UniqueId=2214002
+[script] [rando]	RANDO-SHOP	VENDOR-EVIDENCE	DialogStartedEvent ComponentId=104505 EventLocatorHash=0 Frame=2798 LineIndex=0 LocalizationTag=725624623 PlayCountId=6 RequireActivated=1 SenderHandle=1094556 SoundEventId=3698040659 SoundEventName=SKIDD_CORV_GP1_GP_PARADE_MULTIEMITTER_02 SourceAnimDriverHandle=0 SourceAnimDriverNameHash=0 TrackedNameHash=0 UniqueId=2214003
+[script] [rando]	RANDO-SHOP	VENDOR-EVIDENCE	DialogStartedEvent ComponentId=104505 EventLocatorHash=0 Frame=2798 LineIndex=0 LocalizationTag=440860634 PlayCountId=8 RequireActivated=1 SenderHandle=1094556 SoundEventId=1232377723 SoundEventName=QWRK_CORV_GP1_GP_PARADE_MULTIEMITTER_037 SourceAnimDriverHandle=0 SourceAnimDriverNameHash=0 TrackedNameHash=0 UniqueId=2214004
+[script] [rando]	RANDO-SHOP	VENDOR-EVIDENCE	DialogStartedEvent ComponentId=104511 EventLocatorHash=0 Frame=2799 LineIndex=0 LocalizationTag=725624623 PlayCountId=4 RequireActivated=1 SenderHandle=1094562 SoundEventId=3698040659 SoundEventName=SKIDD_CORV_GP1_GP_PARADE_MULTIEMITTER_02 SourceAnimDriverHandle=0 SourceAnimDriverNameHash=0 TrackedNameHash=0 UniqueId=2214006
+[script] [rando]	RANDO-SHOP	VENDOR-EVIDENCE	DialogStartedEvent ComponentId=104511 EventLocatorHash=0 Frame=2799 LineIndex=0 LocalizationTag=725624623 PlayCountId=6 RequireActivated=1 SenderHandle=1094562 SoundEventId=3698040659 SoundEventName=SKIDD_CORV_GP1_GP_PARADE_MULTIEMITTER_02 SourceAnimDriverHandle=0 SourceAnimDriverNameHash=0 TrackedNameHash=0 UniqueId=2214007
+[script] [rando]	RANDO-SHOP	VENDOR-EVIDENCE	DialogStartedEvent ComponentId=94580 EventLocatorHash=0 Frame=2800 LineIndex=0 LocalizationTag=3906218650 PlayCountId=2 RequireActivated=1 SenderHandle=1086663 SoundEventId=4032871995 SoundEventName=SKIDD_CORV_GP1_GP_PARADE_024 SourceAnimDriverHandle=0 SourceAnimDriverNameHash=0 TrackedNameHash=0 UniqueId=2214008
+[script] [rando]	RANDO-SHOP	VENDOR-EVIDENCE	DialogStartedEvent ComponentId=94580 EventLocatorHash=0 Frame=2800 LineIndex=0 LocalizationTag=3906218650 PlayCountId=3 RequireActivated=1 SenderHandle=1086663 SoundEventId=4032871995 SoundEventName=SKIDD_CORV_GP1_GP_PARADE_024 SourceAnimDriverHandle=0 SourceAnimDriverNameHash=0 TrackedNameHash=0 UniqueId=2214009
+[script] [rando]	RANDO-SHOP	VENDOR-EVIDENCE	DialogStartedEvent ComponentId=94714 EventLocatorHash=0 Frame=2801 LineIndex=0 LocalizationTag=1823128847 PlayCountId=0 RequireActivated=1 SenderHandle=1086666 SoundEventId=2761406262 SoundEventName=RTPT_CORV_GP1_GP_PARADE_002 SourceAnimDriverHandle=0 SourceAnimDriverNameHash=0 TrackedNameHash=0 UniqueId=2214010
+[script] [rando]	RANDO-SHOP	VENDOR-EVIDENCE	DialogStartedEvent ComponentId=94714 EventLocatorHash=0 Frame=2801 LineIndex=0 LocalizationTag=1823128847 PlayCountId=1 RequireActivated=1 SenderHandle=1086666 SoundEventId=2761406262 SoundEventName=RTPT_CORV_GP1_GP_PARADE_002 SourceAnimDriverHandle=0 SourceAnimDriverNameHash=0 TrackedNameHash=0 UniqueId=2214011
+[script] [rando]	RANDO-SHOP	VENDOR-EVIDENCE	DialogStartedEvent ComponentId=104506 EventLocatorHash=0 Frame=2801 LineIndex=0 LocalizationTag=725624623 PlayCountId=5 RequireActivated=1 SenderHandle=1094557 SoundEventId=3698040659 SoundEventName=SKIDD_CORV_GP1_GP_PARADE_MULTIEMITTER_02 SourceAnimDriverHandle=0 SourceAnimDriverNameHash=0 TrackedNameHash=0 UniqueId=2214012
+[script] [rando]	RANDO-SHOP	VENDOR-EVIDENCE	DialogStartedEvent ComponentId=104506 EventLocatorHash=0 Frame=2801 LineIndex=0 LocalizationTag=725624623 PlayCountId=6 RequireActivated=1 SenderHandle=1094557 SoundEventId=3698040659 SoundEventName=SKIDD_CORV_GP1_GP_PARADE_MULTIEMITTER_02 SourceAnimDriverHandle=0 SourceAnimDriverNameHash=0 TrackedNameHash=0 UniqueId=2214013
+[script] [rando]	RANDO-SHOP	VENDOR-EVIDENCE	DialogStartedEvent ComponentId=104506 EventLocatorHash=0 Frame=2802 LineIndex=0 LocalizationTag=4075721084 PlayCountId=7 RequireActivated=1 SenderHandle=1094557 SoundEventId=1662130944 SoundEventName=RTPT_CORV_GP1_GP_PARADE_MULTIEMITTER_002 SourceAnimDriverHandle=0 SourceAnimDriverNameHash=0 TrackedNameHash=0 UniqueId=2214016
+[script] [rando]	RANDO-SHOP	VENDOR-EVIDENCE	DialogStartedEvent ComponentId=104506 EventLocatorHash=0 Frame=2802 LineIndex=0 LocalizationTag=4075721084 PlayCountId=8 RequireActivated=1 SenderHandle=1094557 SoundEventId=1662130944 SoundEventName=RTPT_CORV_GP1_GP_PARADE_MULTIEMITTER_002 SourceAnimDriverHandle=0 SourceAnimDriverNameHash=0 TrackedNameHash=0 UniqueId=2214017
+[script] [rando]	RANDO-SHOP	VENDOR-EVIDENCE	DialogStartedEvent ComponentId=104515 EventLocatorHash=0 Frame=2802 LineIndex=0 LocalizationTag=725624623 PlayCountId=6 RequireActivated=1 SenderHandle=1094566 SoundEventId=3698040659 SoundEventName=SKIDD_CORV_GP1_GP_PARADE_MULTIEMITTER_02 SourceAnimDriverHandle=0 SourceAnimDriverNameHash=0 TrackedNameHash=0 UniqueId=2214018
+[script] [rando]	RANDO-SHOP	VENDOR-EVIDENCE	DialogStartedEvent ComponentId=104515 EventLocatorHash=0 Frame=2802 LineIndex=0 LocalizationTag=725624623 PlayCountId=7 RequireActivated=1 SenderHandle=1094566 SoundEventId=3698040659 SoundEventName=SKIDD_CORV_GP1_GP_PARADE_MULTIEMITTER_02 SourceAnimDriverHandle=0 SourceAnimDriverNameHash=0 TrackedNameHash=0 UniqueId=2214019
+[script] [rando]	RANDO-SHOP	VENDOR-EVIDENCE	DialogStartedEvent ComponentId=104515 EventLocatorHash=0 Frame=2803 LineIndex=0 LocalizationTag=4075721084 PlayCountId=8 RequireActivated=1 SenderHandle=1094566 SoundEventId=1662130944 SoundEventName=RTPT_CORV_GP1_GP_PARADE_MULTIEMITTER_002 SourceAnimDriverHandle=0 SourceAnimDriverNameHash=0 TrackedNameHash=0 UniqueId=2214020
+[script] [rando]	RANDO-SHOP	VENDOR-EVIDENCE	DialogStartedEvent ComponentId=104515 EventLocatorHash=0 Frame=2803 LineIndex=0 LocalizationTag=4075721084 PlayCountId=9 RequireActivated=1 SenderHandle=1094566 SoundEventId=1662130944 SoundEventName=RTPT_CORV_GP1_GP_PARADE_MULTIEMITTER_002 SourceAnimDriverHandle=0 SourceAnimDriverNameHash=0 TrackedNameHash=0 UniqueId=2214021
+[script] [rando]	RANDO-SHOP	VENDOR-EVIDENCE	DialogStartedEvent ComponentId=104505 EventLocatorHash=0 Frame=2803 LineIndex=0 LocalizationTag=725624623 PlayCountId=10 RequireActivated=1 SenderHandle=1094556 SoundEventId=3698040659 SoundEventName=SKIDD_CORV_GP1_GP_PARADE_MULTIEMITTER_02 SourceAnimDriverHandle=0 SourceAnimDriverNameHash=0 TrackedNameHash=0 UniqueId=2214022
+[script] [rando]	RANDO-SHOP	VENDOR-EVIDENCE	DialogStartedEvent ComponentId=104505 EventLocatorHash=0 Frame=2803 LineIndex=0 LocalizationTag=725624623 PlayCountId=11 RequireActivated=1 SenderHandle=1094556 SoundEventId=3698040659 SoundEventName=SKIDD_CORV_GP1_GP_PARADE_MULTIEMITTER_02 SourceAnimDriverHandle=0 SourceAnimDriverNameHash=0 TrackedNameHash=0 UniqueId=2214023
+[script] [rando]	RANDO-SHOP	VENDOR-EVIDENCE	DialogStartedEvent ComponentId=104505 EventLocatorHash=0 Frame=2804 LineIndex=0 LocalizationTag=4075721084 PlayCountId=12 RequireActivated=1 SenderHandle=1094556 SoundEventId=1662130944 SoundEventName=RTPT_CORV_GP1_GP_PARADE_MULTIEMITTER_002 SourceAnimDriverHandle=0 SourceAnimDriverNameHash=0 TrackedNameHash=0 UniqueId=2214024
+[script] [rando]	RANDO-SHOP	VENDOR-EVIDENCE	DialogStartedEvent ComponentId=104505 EventLocatorHash=0 Frame=2804 LineIndex=0 LocalizationTag=4075721084 PlayCountId=13 RequireActivated=1 SenderHandle=1094556 SoundEventId=1662130944 SoundEventName=RTPT_CORV_GP1_GP_PARADE_MULTIEMITTER_002 SourceAnimDriverHandle=0 SourceAnimDriverNameHash=0 TrackedNameHash=0 UniqueId=2214025
+[script] [rando]	RANDO-REAL	no confirmation yet for	weapon:negatron_collider	(direct) - will retry
+[script] [rando]	RANDO-REAL	sent	weapon:negatron_collider	configs/equipment/wpn_kamehameha_item.config	BEFC4010377C182D	via rando_give.dll	request 27	target hero	
+[script] [rando]	RANDO-REAL	direct delivery: message sent to	1	actor(s) for	weapon:negatron_collider
+[script] [rando]	RANDO-REAL	interrupted by a level change:	weapon:negatron_collider
+[script] [rando]	RANDO-DISCOVER	PlanetChangedEvent	OldPlanetName=Malinon
+[script] [rando]	RANDO-ENEMIES	level summary (checkpoint loaded): 0 spawner variable(s), 0 changed (0 still), budget retries 6 | session factory: on, 4 changed, 0 replaced, 0 original, 0 other | template: on, 0 changed, 0 replaced, 0 original, 0 other | group: on, 0 changed, 0 replaced, 0 original, 0 other
+[script] [rando]	RANDO-ENEMIES	level detail: no node spawner considered | SpawnFactory-0 spawns tied to nothing 0 | deaths seen 0 (of our bots 0), bots gone 0 | stalls 0 | jobs dropped 0 | spawns given up 0 | spawn points indexed 0 | species Amoeboids, Goons-4-Less, Indigenous Alien Spitter, Indigenous Crab, Indigenous Puffoid Blizar, Indigenous Sandshark, Nefarious troopers, Pirates, Ratchet, Sargasso Wasp
+[script] [rando]	RANDO-ENEMIES	COVERAGE (session): spawn events observed 0, eligible hostile 0 | replaced 0 of 0 | original despite a change 0, something else 0, not changed 0 of 0 (late discovery 0, unknown kind 0, untied 0, EXCLUDED on purpose 0) | changes written 4, read back 4, write failed 0 | replaced bots seen dead 0 of 0 | changed spawners stopped 0 | replacement kinds quarantined 0
+[script] [rando]	RANDO-ENEMIES	COVERAGE by planet:  | by family:  | by encounter: 
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE POOL: resident 26 | walker 21 | flyer 5 | turret 0 | compatibility max | movement mixed
+[script] [rando]	RANDO-DISCOVER	PlanetChangedEvent	NewPlanetName=Malinon
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE POOL: resident 26 | walker 21 | flyer 5 | turret 0 | compatibility max | movement mixed
+[script] [rando]	RANDO-DISCOVER	InventoryChangedEvent	Actor=2109606 Component=4225787
+[script] [rando]	RANDO-DISCOVER	InventoryChangedEvent	Actor=2109606 Component=4225788
+[script] [rando]	RANDO-DISCOVER	InventoryChangedEvent	Actor=2109606 Component=4225789
+[script] [rando]	RANDO-DISCOVER	GadgetItemAddedEvent	ConfigTypeHash=3505658055 InventoryHandle=4225787 ItemHandle=4225934
+[script] [rando]	RANDO-GADGET	glide
+[script] [rando]	RANDO-DISCOVER	GadgetItemAddedEvent	ConfigTypeHash=1705612936 InventoryHandle=4225787 ItemHandle=4225935
+[script] [rando]	RANDO-GADGET	grapple
+[script] [rando]	RANDO-DISCOVER	GadgetItemAddedEvent	ConfigTypeHash=2861803654 InventoryHandle=4225787 ItemHandle=4225939
+[script] [rando]	RANDO-DISCOVER	GadgetItemAddedEvent	ConfigTypeHash=597851141 InventoryHandle=4225787 ItemHandle=4225940
+[script] [rando]	RANDO-REAL	already in the game:	weapon:negatron_collider	(equipped)
+[script] [rando]	RANDO-DISCOVER	InventoryChangedEvent	Actor=2109606 Component=4225727
+[script] [rando]	RANDO-DISCOVER	InventoryChangedEvent	Actor=2109606 Component=4225728
+[script] [rando]	RANDO-DISCOVER	InventoryChangedEvent	Actor=2109600 Component=4225729
+[script] [rando]	RANDO-DISCOVER	InventoryChangedEvent	Actor=2109606 Component=4225730
+[script] [rando]	RANDO-DISCOVER	InventoryChangedEvent	Actor=2109600 Component=4225731
+[script] [rando]	RANDO-DISCOVER	InventoryChangedEvent	Actor=2109600 Component=4225732
+[script] [rando]	RANDO-DISCOVER	GadgetItemAddedEvent	ConfigTypeHash=565053540 InventoryHandle=4225727 ItemHandle=4225980
+[script] [rando]	RANDO-GADGET	grindboots
+[script] [rando]	RANDO-DISCOVER	GadgetItemAddedEvent	ConfigTypeHash=3984731671 InventoryHandle=4225727 ItemHandle=4225981
+[script] [rando]	RANDO-DISCOVER	GadgetItemAddedEvent	ConfigTypeHash=1700739470 InventoryHandle=4225727 ItemHandle=4225982
+[script] [rando]	RANDO-GADGET	rift_tether
+[script] [rando]	RANDO-DISCOVER	GadgetItemAddedEvent	ConfigTypeHash=2681061161 InventoryHandle=4225727 ItemHandle=4225983
+[script] [rando]	RANDO-DISCOVER	InventoryChangedEvent	Actor=2109602 Component=4225751
+[script] [rando]	RANDO-DISCOVER	InventoryChangedEvent	Actor=2109602 Component=4225752
+[script] [rando]	RANDO-DISCOVER	InventoryChangedEvent	Actor=2109602 Component=4225753
+[script] [rando]	RANDO-DISCOVER	InventoryChangedEvent	Actor=2109602 Component=4225754
+[script] [rando]	RANDO-DISCOVER	InventoryChangedEvent	Actor=2109602 Component=4225755
+[script] [rando]	RANDO-DISCOVER	InventoryChangedEvent	Actor=2109602 Component=4225756
+[script] [rando]	RANDO-DISCOVER	InventoryChangedEvent	Actor=2109601 Component=4225739
+[script] [rando]	RANDO-DISCOVER	InventoryChangedEvent	Actor=2109601 Component=4225740
+[script] [rando]	RANDO-DISCOVER	InventoryChangedEvent	Actor=2109601 Component=4225741
+[script] [rando]	RANDO-DISCOVER	InventoryChangedEvent	Actor=2109601 Component=4225742
+[script] [rando]	RANDO-DISCOVER	InventoryChangedEvent	Actor=2109601 Component=4225743
+[script] [rando]	RANDO-DISCOVER	InventoryChangedEvent	Actor=2109601 Component=4225744
+[script] [rando]	RANDO-DISCOVER	InventoryChangedEvent	Actor=2109603 Component=4225763
+[script] [rando]	RANDO-DISCOVER	InventoryChangedEvent	Actor=2109603 Component=4225764
+[script] [rando]	RANDO-DISCOVER	InventoryChangedEvent	Actor=2109603 Component=4225765
+[script] [rando]	RANDO-DISCOVER	InventoryChangedEvent	Actor=2109603 Component=4225766
+[script] [rando]	RANDO-DISCOVER	InventoryChangedEvent	Actor=2109603 Component=4225767
+[script] [rando]	RANDO-DISCOVER	InventoryChangedEvent	Actor=2109603 Component=4225768
+[script] [rando]	RANDO-PLANET	Malinon	corson_v	rewards unlocked
+[script] [rando]	RANDO-ENEMIES	CHANGED factory Templates B8AD1CF239D1A7F0 (actor 2108036, variable 32711): enm_thugs4less_shooter -> enm_pirate_shingle_q4b [template 1048826 uid F00D65C901F40000 from global resident template; enemy_compat = max: not combat-verified yet, watched (logged only)]
+[script] [rando]	RANDO-ENEMIES	CHANGED factory Templates C204AFD8D3DC9971 (actor 2108038, variable 32697): enm_thugs4less_shooter -> enm_neo_nefarious_sniper [template 1048817 uid F00DB48457870000 from global resident template; enemy_compat = max: not combat-verified yet, watched (logged only)]
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2227733
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2227729
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2227725
+[script] [rando]	RANDO-ENEMIES	CHANGED factory Templates C74BA2E20BBCFF94 (actor 2108040, variable 32555): enm_thugs4less_shooter -> enm_amoeboid_medium_ps4 [template 1048772 uid F00D79216F3E0000 from global resident template; enemy_compat = max: not combat-verified yet, watched (logged only)]
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2227719
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=4215560
+[script] [rando]	RANDO-ENEMIES	CHANGED factory Templates D2045A32097039B4 (actor 2108042, variable 32672): enm_thugs4less_shooter -> enm_indigenous_wasp [template 1048814 uid F00DA82CE9CD0000 from global resident template; enemy_compat = max: not combat-verified yet, watched (logged only)]
+[script] [rando]	RANDO-ENEMIES	CHANGED factory Templates DE76344CF1BD41D2 (actor 2108043, variable 32604): enm_thugs4less_shooter -> enm_indigenous_sandshark [template 1048818 uid F00D54CB6CC50000 from global resident template; enemy_compat = max: not combat-verified yet, watched (logged only)]
+[script] [rando]	RANDO-ENEMIES	CHANGED factory Templates DF156E2CB24723EF (actor 2108044, variable 32435): enm_thugs4less_melee -> enm_neo_nefarious_shooter [template 1048808 uid F00DC50D6E8C0000 from global resident template; enemy_compat = max: not combat-verified yet, watched (logged only)]
+[script] [rando]	RANDO-ENEMIES	CHANGED factory Templates EEF810893B151CD5 (actor 2108047, variable 32465): enm_thugs4less_shooter -> enm_neo_nefarious_melee [template 1048820 uid F00DA17F1AE80000 from global resident template; enemy_compat = max: not combat-verified yet, watched (logged only)]
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2227717
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2227721
+[script] [rando]	RANDO-ENEMIES	CHANGED factory Templates B6BC66605A00C502 (actor 2108381, variable 32652): enm_thugs4less_shooter -> enm_pirate_bladeball [template 1048822 uid F00D88534AA30000 from global resident template; enemy_compat = max: not combat-verified yet, watched (logged only)]
+[script] [rando]	RANDO-DISCOVER	SpawnerStoppedEvent	SpawnerComponentHandle=2227727
+[script] [rando]	RANDO-ENEMIES	scan 1 on corson_v: 18 spawner variable(s) (18 new): 18 factory Templates, 0 node Template, 0 node Template group; 29 enemy kind(s) known here; template actors asked before a spawn: 0, answered 0
+[script] [rando]	RANDO-OMEGA	weapon items: reading the scene's component index (61106 components)
+[script] [rando]	RANDO-DISCOVER	ObjectiveStateChangedEvent	MissionName=MIS_INTRO ObjectiveName=OBJ_INTRO_PARADE_START ObjectiveState=2
+[script] [rando]	RANDO-DISCOVER	ObjectiveStateChangedEvent	MissionName=MIS_INTRO ObjectiveName=OBJ_INTRO_PARADE_PICKUP_WRENCH ObjectiveState=1
+[script] [rando]	RANDO-DISCOVER	WeaponAddedEvent	WeaponType=1002
+[script] [rando]	RANDO-REAL	sent	weapon:ricochet	configs/equipment/wpn_ricochet_item.config	B511407E34E7C680	via rando_give.dll	request 28	target hero	
+[script] [rando]	RANDO-SHOP	STATE frame 3000 load 7: looking for the vendor (weapon config lookups 0 pending) | seed shop mode shuffle, slots yes, shop_runtime true
+[script] [rando]	RANDO-SHOP	weapon config lookups not asked (ran past the 8 ms frame budget) - asked again
+[script] [rando]	RANDO-REAL	weapon type	1004	is	weapon:ricochet
+[script] [rando]	RANDO-REAL	confirmed	weapon:ricochet	via	native	after	0	frames	
+[script] [rando]	RANDO-NOTIFY	Added to your inventory: Ricochet
+[script] [rando]	RANDO-DISCOVER	WeaponAddedEvent	WeaponType=1004
+[script] [rando]	RANDO-DISCOVER	ObjectiveStateChangedEvent	MissionName=MIS_INTRO ObjectiveName=OBJ_INTRO_PARADE_PICKUP_WRENCH ObjectiveState=2
+[script] [rando]	RANDO-DISCOVER	ObjectiveStateChangedEvent	MissionName=MIS_INTRO ObjectiveName=OBJ_INTRO_GOING_DOWN ObjectiveState=1
+[script] [rando]	RANDO-DISCOVER	CheckpointTriggeredEvent	CheckpointHash=3095202961 Loaded=true
+[script] [rando]	RANDO-TRAVEL	RANDO-CHECKPOINT	CHK_MALINON_INTRO_GOING_DOWN	hash 3095202961	on	corson_v
+[script] [rando]	RANDO-ENEMIES	level summary (planet Malinon): 18 spawner variable(s), 8 changed (0 still), budget retries 6 | session factory: on, 12 changed, 0 replaced, 0 original, 0 other | template: on, 0 changed, 0 replaced, 0 original, 0 other | group: on, 0 changed, 0 replaced, 0 original, 0 other
+[script] [rando]	RANDO-ENEMIES	level detail: factory Templates: 1 Boss Randomizer off, 8 CHANGED, 9 empty | SpawnFactory-0 spawns tied to nothing 0 | deaths seen 0 (of our bots 0), bots gone 0 | stalls 0 | jobs dropped 0 | spawns given up 0 | spawn points indexed 0 | species Amoeboids, Goons-4-Less, Indigenous Alien Spitter, Indigenous Crab, Indigenous Puffoid Blizar, Indigenous Sandshark, Nefarious troopers, Pirates, Ratchet, Sargasso Wasp
+[script] [rando]	RANDO-ENEMIES	COVERAGE (session): spawn events observed 0, eligible hostile 0 | replaced 0 of 0 | original despite a change 0, something else 0, not changed 0 of 0 (late discovery 0, unknown kind 0, untied 0, EXCLUDED on purpose 0) | changes written 12, read back 12, write failed 0 | replaced bots seen dead 0 of 0 | changed spawners stopped 0 | replacement kinds quarantined 0
+[script] [rando]	RANDO-ENEMIES	COVERAGE by planet:  | by family:  | by encounter: 
+[script] [rando]	RANDO-ENEMIES	checkpoint load: 8 change(s) and 30 enemy kind(s) kept until the level shows it is the same scene
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE POOL: resident 26 | walker 21 | flyer 5 | turret 0 | compatibility max | movement mixed
+[script] [rando]	RANDO-ENEMIES	CHECKPOINT KEPT (a kept change is still in its variable): 4 enemy kind(s) of the level before are known again, 8 change(s) can be kept
+[script] [rando]	RANDO-ENEMIES	KEPT over the checkpoint load: factory Templates B8AD1CF239D1A7F0: enm_thugs4less_shooter -> enm_pirate_shingle_q4b (enemy_compat = max: not combat-verified yet, watched (logged only))
+[script] [rando]	RANDO-ENEMIES	KEPT over the checkpoint load: factory Templates C204AFD8D3DC9971: enm_thugs4less_shooter -> enm_neo_nefarious_sniper (enemy_compat = max: not combat-verified yet, watched (logged only))
+[script] [rando]	RANDO-ENEMIES	KEPT over the checkpoint load: factory Templates C74BA2E20BBCFF94: enm_thugs4less_shooter -> enm_amoeboid_medium_ps4 (enemy_compat = max: not combat-verified yet, watched (logged only))
+[script] [rando]	RANDO-ENEMIES	KEPT over the checkpoint load: factory Templates D2045A32097039B4: enm_thugs4less_shooter -> enm_indigenous_wasp (enemy_compat = max: not combat-verified yet, watched (logged only))
+[script] [rando]	RANDO-ENEMIES	KEPT over the checkpoint load: factory Templates DE76344CF1BD41D2: enm_thugs4less_shooter -> enm_indigenous_sandshark (enemy_compat = max: not combat-verified yet, watched (logged only))
+[script] [rando]	RANDO-ENEMIES	KEPT over the checkpoint load: factory Templates DF156E2CB24723EF: enm_thugs4less_melee -> enm_neo_nefarious_shooter (enemy_compat = max: not combat-verified yet, watched (logged only))
+[script] [rando]	RANDO-ENEMIES	KEPT over the checkpoint load: factory Templates EEF810893B151CD5: enm_thugs4less_shooter -> enm_neo_nefarious_melee (enemy_compat = max: not combat-verified yet, watched (logged only))
+[script] [rando]	RANDO-ENEMIES	KEPT over the checkpoint load: factory Templates B6BC66605A00C502: enm_thugs4less_shooter -> enm_pirate_bladeball (enemy_compat = max: not combat-verified yet, watched (logged only))
+[script] [rando]	RANDO-ENEMIES	CHANGED factory Templates 81B1E0B442BEAB99 (actor 2122121, variable 32596): enm_thugs4less_shooter -> enm_amoeboid_large_ps4 [template 1048771 uid F00D08E11D640000 from global resident template; enemy_compat = max: not combat-verified yet, watched (logged only)]
+[script] [rando]	RANDO-ENEMIES	CHANGED factory Templates 840F83BFF4AAC132 (actor 2122123, variable 32474): enm_thugs4less_shooter -> enm_neo_nefarious_grenadier [template 1048815 uid F00DA8FB2A3C0000 from global resident template; enemy_compat = max: not combat-verified yet, watched (logged only)]
+[script] [rando]	RANDO-ENEMIES	CHANGED factory Templates 90824D6270258B2B (actor 2122124, variable 32557): enm_thugs4less_melee -> enm_indigenous_puffoid [template 1048776 uid F00D946F461D0000 from global resident template; enemy_compat = max: not combat-verified yet, watched (logged only)]
+[script] [rando]	RANDO-ENEMIES	CHANGED factory Templates 91E318AE76E31388 (actor 2122125, variable 32577): enm_thugs4less_shooter -> enm_pirate_robot_melee [template 1048823 uid F00D3BBB89EF0000 from global resident template; enemy_compat = max: not combat-verified yet, watched (logged only)]
+[script] [rando]	RANDO-ENEMIES	CHANGED factory Templates 9981A944C1C64C9D (actor 2122126, variable 32466): enm_thugs4less_shooter -> enm_amoeboid_small_ps4 [template 1048773 uid F00D8844D76B0000 from global resident template; enemy_compat = max: not combat-verified yet, watched (logged only)]
+[script] [rando]	RANDO-ENEMIES	CHANGED factory Templates 9E482F688FE471F2 (actor 2122127, variable 32603): enm_thugs4less_shooter -> enm_indigenous_alien_spitter [template 1048811 uid F00D487AE13C0000 from global resident template; enemy_compat = max: not combat-verified yet, watched (logged only)]
+[script] [rando]	RANDO-ENEMIES	CHANGED factory Templates 9F212A1D630CBF5A (actor 2122128, variable 32710): enm_thugs4less_shooter -> enm_neo_nefarious_heavy [template 1048819 uid F00DC36C89890000 from global resident template; enemy_compat = max: not combat-verified yet, watched (logged only)]
+[script] [rando]	RANDO-ENEMIES	CHANGED factory Templates A872EE65F26D3063 (actor 2122129, variable 32457): enm_thugs4less_shooter -> enm_indigenous_crab [template 1048812 uid F00DA78B0CED0000 from global resident template; enemy_compat = max: not combat-verified yet, watched (logged only)]
+[script] [rando]	RANDO-ENEMIES	scan 1 on corson_v: 28 spawner variable(s) (28 new): 28 factory Templates, 0 node Template, 0 node Template group; 29 enemy kind(s) known here; template actors asked before a spawn: 0, answered 0
+[script] [rando]	RANDO-SHOP	STATE frame 3120 load 8: looking for the vendor (weapon config lookups 0 pending) | seed shop mode shuffle, slots yes, shop_runtime true
+[script] [rando]	RANDO-OMEGA	weapon items: reading the scene's component index (61242 components)
+[script] [rando]	RANDO-REAL	weapon replay seen (2 weapons) - late answers can be recognised now
+[script] [rando]	RANDO-DISCOVER	ObjectiveStateChangedEvent	MissionName=MIS_INTRO ObjectiveName=OBJ_INTRO_GOING_DOWN ObjectiveState=2
+[script] [rando]	RANDO-DISCOVER	ObjectiveStateChangedEvent	MissionName=MIS_INTRO ObjectiveName=OBJ_INTRO_PARADE_VELDIN_START ObjectiveState=1
+[script] [rando]	RANDO-DISCOVER	CheckpointTriggeredEvent	CheckpointHash=2893844490 Loaded=true
+[script] [rando]	RANDO-TRAVEL	RANDO-CHECKPOINT	CHK_MALINON_INTRO_PARADE_VELDIN_FLOAT	hash 2893844490	on	corson_v
+[script] [rando]	RANDO-ENEMIES	level summary (checkpoint loaded): 28 spawner variable(s), 16 changed (0 still), budget retries 12 | session factory: on, 28 changed, 0 replaced, 0 original, 0 other | template: on, 0 changed, 0 replaced, 0 original, 0 other | group: on, 0 changed, 0 replaced, 0 original, 0 other
+[script] [rando]	RANDO-ENEMIES	level detail: factory Templates: 1 Boss Randomizer off, 16 CHANGED, 11 empty | SpawnFactory-0 spawns tied to nothing 0 | deaths seen 0 (of our bots 0), bots gone 0 | stalls 0 | jobs dropped 0 | spawns given up 0 | spawn points indexed 0 | species Amoeboids, Goons-4-Less, Indigenous Alien Spitter, Indigenous Crab, Indigenous Puffoid Blizar, Indigenous Sandshark, Nefarious troopers, Pirates, Ratchet, Sargasso Wasp
+[script] [rando]	RANDO-ENEMIES	COVERAGE (session): spawn events observed 0, eligible hostile 0 | replaced 0 of 0 | original despite a change 0, something else 0, not changed 0 of 0 (late discovery 0, unknown kind 0, untied 0, EXCLUDED on purpose 0) | changes written 20, read back 20, write failed 0 | replaced bots seen dead 0 of 0 | changed spawners stopped 0 | replacement kinds quarantined 0
+[script] [rando]	RANDO-ENEMIES	COVERAGE by planet:  | by family:  | by encounter: 
+[script] [rando]	RANDO-ENEMIES	checkpoint load: 16 change(s) and 30 enemy kind(s) kept until the level shows it is the same scene
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE POOL: resident 26 | walker 21 | flyer 5 | turret 0 | compatibility max | movement mixed
+[script] [rando]	RANDO-ENEMIES	CHECKPOINT KEPT (a kept change is still in its variable): 4 enemy kind(s) of the level before are known again, 16 change(s) can be kept
+[script] [rando]	RANDO-ENEMIES	KEPT over the checkpoint load: factory Templates B8AD1CF239D1A7F0: enm_thugs4less_shooter -> enm_pirate_shingle_q4b (enemy_compat = max: not combat-verified yet, watched (logged only))
+[script] [rando]	RANDO-ENEMIES	KEPT over the checkpoint load: factory Templates C204AFD8D3DC9971: enm_thugs4less_shooter -> enm_neo_nefarious_sniper (enemy_compat = max: not combat-verified yet, watched (logged only))
+[script] [rando]	RANDO-ENEMIES	KEPT over the checkpoint load: factory Templates C74BA2E20BBCFF94: enm_thugs4less_shooter -> enm_amoeboid_medium_ps4 (enemy_compat = max: not combat-verified yet, watched (logged only))
+[script] [rando]	RANDO-ENEMIES	KEPT over the checkpoint load: factory Templates D2045A32097039B4: enm_thugs4less_shooter -> enm_indigenous_wasp (enemy_compat = max: not combat-verified yet, watched (logged only))
+[script] [rando]	RANDO-ENEMIES	KEPT over the checkpoint load: factory Templates DE76344CF1BD41D2: enm_thugs4less_shooter -> enm_indigenous_sandshark (enemy_compat = max: not combat-verified yet, watched (logged only))
+[script] [rando]	RANDO-ENEMIES	KEPT over the checkpoint load: factory Templates DF156E2CB24723EF: enm_thugs4less_melee -> enm_neo_nefarious_shooter (enemy_compat = max: not combat-verified yet, watched (logged only))
+[script] [rando]	RANDO-ENEMIES	KEPT over the checkpoint load: factory Templates EEF810893B151CD5: enm_thugs4less_shooter -> enm_neo_nefarious_melee (enemy_compat = max: not combat-verified yet, watched (logged only))
+[script] [rando]	RANDO-ENEMIES	KEPT over the checkpoint load: factory Templates B6BC66605A00C502: enm_thugs4less_shooter -> enm_pirate_bladeball (enemy_compat = max: not combat-verified yet, watched (logged only))
+[script] [rando]	RANDO-ENEMIES	scan 2 on corson_v: 28 spawner variable(s) (28 new): 28 factory Templates, 0 node Template, 0 node Template group; 29 enemy kind(s) known here; template actors asked before a spawn: 0, answered 0
+[script] [rando]	RANDO-SHOP	STATE frame 3600 load 9: looking for the vendor (weapon config lookups 0 pending) | seed shop mode shuffle, slots yes, shop_runtime true
+[script] [rando]	RANDO-SHOP	weapon config lookups not asked (ran past the 8 ms frame budget) - asked again
+[script] [rando]	RANDO-HUB	the parade is at checkpoint	CHK_MALINON_INTRO_PARADE_VELDIN_FLOAT	(hash 2893844490)	- the prologue resumes there
+[script] [rando]	RANDO-HUB	going to the hub (Nefarious City):	the parade handed Ratchet back after his wrench
+[script] [rando]	RANDO-NOTIFY	Randomizer: to Nefarious City - the hub; its story starts there
+[script] [rando]	RANDO-HUB	prologue:	MIS_INTRO	written Complete Finished:	done (active -> complete)
+[script] [rando]	HUB: corson_intro finished (ended at the hub start) - 1/14
+[script] [rando]	location planet:corson_v (destination corson_intro finished)
+[script] [rando]	received Omega Bombardier
+[script] [rando]	  Bombardier given first: Omega Bombardier needs the weapon
+[script] [rando]	RANDO-NOTIFY	Randomizer: Omega Bombardier - Bombardier added first (an Omega needs the weapon); its Omega flag is set as soon as the weapon is in your inventory
+[script] [rando]	RANDO-HUB	destination	corson_intro	closed by the hub:	ended at the hub start
+[script] [rando]	RANDO-HUB	hero:	ratchet	confirmed	(nefcity_1)
+[script] [rando]	RANDO-HUB	destination	nefcity_1	mission	MIS_NEFCITY_01	is	inactive	(hero ratchet confirmed)
+[script] [rando]	RANDO-HUB	made available	MIS_NEFCITY_01	done (inactive -> available)
+[script] [rando]	RANDO-DISCOVER	MissionStateChangedEvent	MissionName=MIS_NEFCITY_01 MissionState=2 PreviousState=1
+[script] [rando]	RANDO-ENEMIES	STORY SAFETY mission active:	MIS_NEFCITY_01
+[script] [rando]	RANDO-DISCOVER	StartMissionDevstatsEvent	IsReplay=false MissionName=MIS_NEFCITY_01 MissionSegmentId=D77C064D8893F59F73479BAC69F10FD2
+[script] [rando]	RANDO-ENEMIES	STORY SAFETY mission started:	MIS_NEFCITY_01
+[script] [rando]	RANDO-HUB	start	MIS_NEFCITY_01	done (available -> active)
+[script] [rando]	RANDO-HUB	hub start:	nefcity_1	running	made available, then started	MIS_NEFCITY_01
+[script] [rando]	RANDO-HUB	destination	nefcity_1:	story	MIS_NEFCITY_01 made available, then started
+[script] [rando]	RANDO-REAL	sent	weapon:bombardier	configs/equipment/wpn_carpetbomber_item.config	9270599F5245473B	via rando_give.dll	request 53	target hero	
+[script] [rando]	RANDO-REAL	weapon type	1006	is	weapon:bombardier
+[script] [rando]	RANDO-REAL	confirmed	weapon:bombardier	via	native	after	0	frames	
+[script] [rando]	RANDO-NOTIFY	Added to your inventory: Bombardier
+[script] [rando]	RANDO-DISCOVER	WeaponAddedEvent	WeaponType=1006
+[script] [rando]	RANDO-HUB	with	nefcity_1: made available	MIS_NEFCITY_01_TRAINSTATION	done (inactive -> available)
+[script] [rando]	RANDO-HUB	opening of nefcity_1: CHK_NEFCITY_END_PASSIVE_SHIFT (hash 3046787773, known)
+[travel] warp to CHK_NEFCITY_END_PASSIVE_SHIFT (region 884)
+[script] [rando]	RANDO-HUB	travel:	warp	to	CHK_NEFCITY_END_PASSIVE_SHIFT	for	nefarious_city	nefcity_1	hub start: nefcity_1 (its opening scene)	nil
+[script] [rando]	RANDO-DISCOVER	PlanetChangedEvent	NewPlanetName=NefCity OldPlanetName=Malinon
+[script] [rando]	RANDO-ENEMIES	put back (planet NefCity): factory Templates B8AD1CF239D1A7F0: OK
+[script] [rando]	RANDO-ENEMIES	put back (planet NefCity): factory Templates C204AFD8D3DC9971: OK
+[script] [rando]	RANDO-ENEMIES	put back (planet NefCity): factory Templates C74BA2E20BBCFF94: OK
+[script] [rando]	RANDO-ENEMIES	put back (planet NefCity): factory Templates D2045A32097039B4: OK
+[script] [rando]	RANDO-ENEMIES	put back (planet NefCity): factory Templates DE76344CF1BD41D2: OK
+[script] [rando]	RANDO-ENEMIES	put back (planet NefCity): factory Templates DF156E2CB24723EF: OK
+[script] [rando]	RANDO-ENEMIES	put back (planet NefCity): factory Templates EEF810893B151CD5: OK
+[script] [rando]	RANDO-ENEMIES	put back (planet NefCity): factory Templates B6BC66605A00C502: OK
+[script] [rando]	RANDO-ENEMIES	16 changed spawner(s) put back: planet NefCity
+[script] [rando]	RANDO-ENEMIES	level summary (checkpoint loaded): 28 spawner variable(s), 16 changed (0 still), budget retries 12 | session factory: on, 44 changed, 0 replaced, 0 original, 0 other | template: on, 0 changed, 0 replaced, 0 original, 0 other | group: on, 0 changed, 0 replaced, 0 original, 0 other
+[script] [rando]	RANDO-ENEMIES	level detail: factory Templates: 1 Boss Randomizer off, 16 CHANGED, 11 empty | SpawnFactory-0 spawns tied to nothing 0 | deaths seen 0 (of our bots 0), bots gone 0 | stalls 0 | jobs dropped 0 | spawns given up 0 | spawn points indexed 0 | species Amoeboids, Goons-4-Less, Indigenous Alien Spitter, Indigenous Crab, Indigenous Puffoid Blizar, Indigenous Sandshark, Nefarious troopers, Pirates, Ratchet, Sargasso Wasp
+[script] [rando]	RANDO-ENEMIES	COVERAGE (session): spawn events observed 0, eligible hostile 0 | replaced 0 of 0 | original despite a change 0, something else 0, not changed 0 of 0 (late discovery 0, unknown kind 0, untied 0, EXCLUDED on purpose 0) | changes written 20, read back 20, write failed 0 | replaced bots seen dead 0 of 0 | changed spawners stopped 0 | replacement kinds quarantined 0
+[script] [rando]	RANDO-ENEMIES	COVERAGE by planet:  | by family:  | by encounter: 
+[script] [rando]	RANDO-PLANET	NefCity	nefarious_city	rewards unlocked
+[script] [rando]	HUB: the campaign starts at Nefarious City (CHK_NEFCITY_END_PASSIVE_SHIFT)
+[script] [rando]	RANDO-HUB	start menu:	1. Nefarious City - the hub's story  |  2. Battle Arena - Zurkie's Battleplex  |  3. revisit Corson V (Megalopolis)
+[script] [rando]	RANDO-NOTIFY	Nefarious City - the hub: its story starts here. Travel with the ship's planet menu
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE POOL: resident 26 | walker 21 | flyer 5 | turret 0 | compatibility max | movement mixed
+[script] [rando]	RANDO-ENEMIES	EXCLUDED AREA entered (nefcity_early_battle): nothing is randomized here
+[script] [rando]	RANDO-DISCOVER	ObjectiveStateChangedEvent	MissionName=MIS_NEFCITY_01 ObjectiveName=OBJ_NEFCITY_GO_TO_NEFCITY ObjectiveState=1
+[script] [rando]	RANDO-HUB	objective	MIS_NEFCITY_01	OBJ_NEFCITY_GO_TO_NEFCITY	1
+[script] [rando]	RANDO-DISCOVER	WeaponAddedEvent	WeaponType=1007
+[script] [rando]	RANDO-OMEGA	weapon items: reading the scene's component index (16615 components)
+[script] [rando]	RANDO-DISCOVER	GainBoltEvent	NewBolts=32 TotalBolts=32
+[script] [rando]	RANDO-ENEMIES	scan 4 on nefarious_city: 9 spawner variable(s) (9 new): 1 factory Templates, 8 node Template, 0 node Template group; 26 enemy kind(s) known here; template actors asked before a spawn: 6, answered 0
+[script] [rando]	RANDO-HUB	planetary travel and level bits left to the game while	nefcity_1	runs (its own rifts)	(hub start)
+[script] [rando]	RANDO-REAL	RANDO-RESTORE after	the trip to nefarious_city:	1	weapon(s) reported by the load,	3	known as yours - nothing to do
+[script] [rando]	RANDO-DISCOVER	CheckpointTriggeredEvent	CheckpointHash=3046787773 Loaded=true
+[script] [rando]	RANDO-TRAVEL	RANDO-CHECKPOINT	CHK_NEFCITY_END_PASSIVE_SHIFT	hash 3046787773	on	nefarious_city
+[script] [rando]	RANDO-HUB	opening of	nefcity_1	loaded:	CHK_NEFCITY_END_PASSIVE_SHIFT	-	MIS_NEFCITY_01 at OBJ_NEFCITY_GO_TO_NEFCITY
+[script] [rando]	RANDO-ENEMIES	level summary (planet NefCity): 9 spawner variable(s), 0 changed (0 still), budget retries 12 | session factory: on, 44 changed, 0 replaced, 0 original, 0 other | template: on, 0 changed, 0 replaced, 0 original, 0 other | group: on, 0 changed, 0 replaced, 0 original, 0 other
+[script] [rando]	RANDO-ENEMIES	level detail: factory Templates: 1 excluded area (nefcity_early_battle) | SpawnFactory-0 spawns tied to nothing 0 | deaths seen 0 (of our bots 0), bots gone 0 | stalls 0 | jobs dropped 0 | spawns given up 0 | spawn points indexed 13 | species Amoeboids, Goons-4-Less, Indigenous Alien Spitter, Indigenous Crab, Indigenous Puffoid, Indigenous Sandshark, Nefarious troopers, Pirates, Ratchet, Sargasso Wasp
+[script] [rando]	RANDO-ENEMIES	COVERAGE (session): spawn events observed 0, eligible hostile 0 | replaced 0 of 0 | original despite a change 0, something else 0, not changed 0 of 0 (late discovery 0, unknown kind 0, untied 0, EXCLUDED on purpose 0) | changes written 20, read back 20, write failed 0 | replaced bots seen dead 0 of 0 | changed spawners stopped 0 | replacement kinds quarantined 0
+[script] [rando]	RANDO-ENEMIES	COVERAGE by planet:  | by family:  | by encounter: 
+[script] [rando]	RANDO-ENEMIES	checkpoint load: 0 change(s) and 27 enemy kind(s) kept until the level shows it is the same scene
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE POOL: resident 26 | walker 21 | flyer 5 | turret 0 | compatibility max | movement mixed
+[script] [rando]	RANDO-ENEMIES	CHECKPOINT KEPT (template 2113935 is still loaded): 0 enemy kind(s) of the level before are known again, 0 change(s) can be kept
+[script] [rando]	RANDO-ENEMIES	learned template 2108478 (uid nil): npc_civ_robot_02 = friendly/NPCBot, role never (template actor)
+[script] [rando]	RANDO-ENEMIES	learned template 2108481 (uid nil): npc_civ_robot_01 = friendly/NPCBot, role never (template actor)
+[script] [rando]	RANDO-ENEMIES	scan 1 on nefarious_city: 17 spawner variable(s) (17 new): 14 factory Templates, 3 node Template, 0 node Template group; 26 enemy kind(s) known here; template actors asked before a spawn: 2, answered 2
+[script] [rando]	RANDO-SHOP	STATE frame 4440 load 10: looking for the vendor (weapon config lookups 0 pending) | seed shop mode shuffle, slots yes, shop_runtime true
+[script] [rando]	RANDO-ENEMIES	scan 2 on nefarious_city: 50 spawner variable(s) (33 new): 47 factory Templates, 3 node Template, 0 node Template group; 29 enemy kind(s) known here; template actors asked before a spawn: 2, answered 2
+[script] [rando]	RANDO-OMEGA	weapon items: reading the scene's component index (74470 components)
+[script] [rando]	RANDO-OMEGA	RANDO-ERROR	search:	scripts\17_rando_omega.lua:677: ran past the 8 ms frame budget
+[script] [rando]	RANDO-DISCOVER	CheckpointTriggeredEvent	CheckpointHash=2052464476 Loaded=true
+[script] [rando]	RANDO-TRAVEL	RANDO-CHECKPOINT	CHK_NEFCITY_START	hash 2052464476	on	nefarious_city
+[script] [rando]	RANDO-ENEMIES	level summary (checkpoint loaded): 68 spawner variable(s), 0 changed (0 still), budget retries 20 | session factory: on, 44 changed, 0 replaced, 0 original, 0 other | template: on, 0 changed, 0 replaced, 0 original, 0 other | group: on, 0 changed, 0 replaced, 0 original, 0 other
+[script] [rando]	RANDO-ENEMIES	level detail: factory Templates: 47 excluded area (nefcity_early_battle) | SpawnFactory-0 spawns tied to nothing 0 | deaths seen 0 (of our bots 0), bots gone 0 | stalls 0 | jobs dropped 0 | spawns given up 0 | spawn points indexed 40 | species Amoeboids, Goons-4-Less, Indigenous Alien Spitter, Indigenous Crab, Indigenous Puffoid, Indigenous Sandshark, Nefarious troopers, Pirates, Ratchet, Sargasso Wasp
+[script] [rando]	RANDO-ENEMIES	COVERAGE (session): spawn events observed 0, eligible hostile 0 | replaced 0 of 0 | original despite a change 0, something else 0, not changed 0 of 0 (late discovery 0, unknown kind 0, untied 0, EXCLUDED on purpose 0) | changes written 20, read back 20, write failed 0 | replaced bots seen dead 0 of 0 | changed spawners stopped 0 | replacement kinds quarantined 0
+[script] [rando]	RANDO-ENEMIES	COVERAGE by planet:  | by family:  | by encounter: 
+[script] [rando]	RANDO-ENEMIES	checkpoint load: 0 change(s) and 47 enemy kind(s) kept until the level shows it is the same scene
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE POOL: resident 26 | walker 21 | flyer 5 | turret 0 | compatibility max | movement mixed
+[script] [rando]	RANDO-ENEMIES	CHECKPOINT KEPT (template 2113935 is still loaded): 20 enemy kind(s) of the level before are known again, 0 change(s) can be kept
+[script] [rando]	RANDO-ENEMIES	scan 2 on nefarious_city: 28 spawner variable(s) (28 new): 28 factory Templates, 0 node Template, 0 node Template group; 29 enemy kind(s) known here; template actors asked before a spawn: 0, answered 0
+[script] [rando]	RANDO-SHOP	STATE frame 5160 load 11: looking for the vendor (weapon config lookups 0 pending) | seed shop mode shuffle, slots yes, shop_runtime true
+[script] [rando]	RANDO-DISCOVER	ObjectiveStateChangedEvent	MissionName=MIS_NEFCITY_01 ObjectiveName=OBJ_NEFCITY_GO_TO_NEFCITY ObjectiveState=2
+[script] [rando]	RANDO-HUB	objective	MIS_NEFCITY_01	OBJ_NEFCITY_GO_TO_NEFCITY	2
+[script] [rando]	RANDO-DISCOVER	ObjectiveStateChangedEvent	MissionName=MIS_NEFCITY_01 ObjectiveName=OBJ_NEFCITY_START ObjectiveState=1
+[script] [rando]	RANDO-HUB	objective	MIS_NEFCITY_01	OBJ_NEFCITY_START	1
+[script] [rando]	RANDO-ENEMIES	scan 4 on nefarious_city: 34 spawner variable(s) (6 new): 34 factory Templates, 0 node Template, 0 node Template group; 29 enemy kind(s) known here; template actors asked before a spawn: 0, answered 0
+[script] [rando]	RANDO-OMEGA	weapon items: reading the scene's component index (84647 components)
+[script] [rando]	RANDO-DISCOVER	GainBoltEvent	NewBolts=3 TotalBolts=35
+[script] [rando]	RANDO-DISCOVER	ObjectiveStateChangedEvent	MissionName=MIS_NEFCITY_01 ObjectiveName=OBJ_NEFCITY_START ObjectiveState=2
+[script] [rando]	RANDO-HUB	objective	MIS_NEFCITY_01	OBJ_NEFCITY_START	2
+[script] [rando]	RANDO-DISCOVER	ObjectiveStateChangedEvent	MissionName=MIS_NEFCITY_01 ObjectiveName=OBJ_NEFCITY_BAZAAR ObjectiveState=1
+[script] [rando]	RANDO-HUB	objective	MIS_NEFCITY_01	OBJ_NEFCITY_BAZAAR	1
+[script] [rando]	RANDO-DISCOVER	CheckpointTriggeredEvent	CheckpointHash=696621431 Loaded=true
+[script] [rando]	RANDO-TRAVEL	RANDO-CHECKPOINT	CHK_NEFCITY_BAZAAR	hash 696621431	on	nefarious_city
+[script] [rando]	RANDO-ENEMIES	level summary (checkpoint loaded): 34 spawner variable(s), 0 changed (0 still), budget retries 34 | session factory: on, 44 changed, 0 replaced, 0 original, 0 other | template: on, 0 changed, 0 replaced, 0 original, 0 other | group: on, 0 changed, 0 replaced, 0 original, 0 other
+[script] [rando]	RANDO-ENEMIES	level detail: factory Templates: 34 excluded area (nefcity_early_battle) | SpawnFactory-0 spawns tied to nothing 0 | deaths seen 0 (of our bots 0), bots gone 0 | stalls 0 | jobs dropped 0 | spawns given up 0 | spawn points indexed 0 | species Amoeboids, Goons-4-Less, Indigenous Alien Spitter, Indigenous Crab, Indigenous Puffoid, Indigenous Sandshark, Nefarious troopers, Pirates, Ratchet, Sargasso Wasp
+[script] [rando]	RANDO-ENEMIES	COVERAGE (session): spawn events observed 0, eligible hostile 0 | replaced 0 of 0 | original despite a change 0, something else 0, not changed 0 of 0 (late discovery 0, unknown kind 0, untied 0, EXCLUDED on purpose 0) | changes written 20, read back 20, write failed 0 | replaced bots seen dead 0 of 0 | changed spawners stopped 0 | replacement kinds quarantined 0
+[script] [rando]	RANDO-ENEMIES	COVERAGE by planet:  | by family:  | by encounter: 
+[script] [rando]	RANDO-ENEMIES	checkpoint load: 0 change(s) and 47 enemy kind(s) kept until the level shows it is the same scene
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE POOL: resident 26 | walker 21 | flyer 5 | turret 0 | compatibility max | movement mixed
+[script] [rando]	RANDO-ENEMIES	CHECKPOINT KEPT (template 2115150 is still loaded): 20 enemy kind(s) of the level before are known again, 0 change(s) can be kept
+[script] [rando]	RANDO-ENEMIES	scan 1 on nefarious_city: 33 spawner variable(s) (33 new): 33 factory Templates, 0 node Template, 0 node Template group; 29 enemy kind(s) known here; template actors asked before a spawn: 0, answered 0
+[script] [rando]	RANDO-SHOP	STATE frame 6480 load 12: looking for the vendor (weapon config lookups 0 pending) | seed shop mode shuffle, slots yes, shop_runtime true
+[script] [rando]	RANDO-DISCOVER	ObjectiveStateChangedEvent	MissionName=MIS_NEFCITY_01 ObjectiveName=OBJ_NEFCITY_BAZAAR ObjectiveState=2
+[script] [rando]	RANDO-HUB	objective	MIS_NEFCITY_01	OBJ_NEFCITY_BAZAAR	2
+[script] [rando]	RANDO-DISCOVER	ObjectiveStateChangedEvent	MissionName=MIS_NEFCITY_01 ObjectiveName=OBJ_NEFCITY_BAZAAR_COMPLETE ObjectiveState=1
+[script] [rando]	RANDO-HUB	objective	MIS_NEFCITY_01	OBJ_NEFCITY_BAZAAR_COMPLETE	1
+[script] [rando]	RANDO-DISCOVER	CheckpointTriggeredEvent	CheckpointHash=1176643395 Loaded=true
+[script] [rando]	RANDO-TRAVEL	RANDO-CHECKPOINT	CHK_NEFCITY_BAZAAR_WEAPON_VENDOR	hash 1176643395	on	nefarious_city
+[script] [rando]	RANDO-ENEMIES	level summary (checkpoint loaded): 69 spawner variable(s), 0 changed (0 still), budget retries 39 | session factory: on, 44 changed, 0 replaced, 0 original, 0 other | template: on, 0 changed, 0 replaced, 0 original, 0 other | group: on, 0 changed, 0 replaced, 0 original, 0 other
+[script] [rando]	RANDO-ENEMIES	level detail: factory Templates: 57 excluded area (nefcity_early_battle) | SpawnFactory-0 spawns tied to nothing 0 | deaths seen 0 (of our bots 0), bots gone 0 | stalls 0 | jobs dropped 0 | spawns given up 0 | spawn points indexed 26 | species Amoeboids, Goons-4-Less, Indigenous Alien Spitter, Indigenous Crab, Indigenous Puffoid, Indigenous Sandshark, Nefarious troopers, Pirates, Ratchet, Sargasso Wasp
+[script] [rando]	RANDO-ENEMIES	COVERAGE (session): spawn events observed 0, eligible hostile 0 | replaced 0 of 0 | original despite a change 0, something else 0, not changed 0 of 0 (late discovery 0, unknown kind 0, untied 0, EXCLUDED on purpose 0) | changes written 20, read back 20, write failed 0 | replaced bots seen dead 0 of 0 | changed spawners stopped 0 | replacement kinds quarantined 0
+[script] [rando]	RANDO-ENEMIES	COVERAGE by planet:  | by family:  | by encounter: 
+[script] [rando]	RANDO-ENEMIES	checkpoint load: 0 change(s) and 51 enemy kind(s) kept until the level shows it is the same scene
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE POOL: resident 26 | walker 21 | flyer 5 | turret 0 | compatibility max | movement mixed
+[script] [rando]	RANDO-DISCOVER	CheckpointTriggeredEvent	CheckpointHash=1176643395 Loaded=false
+[script] [rando]	RANDO-ENEMIES	CHECKPOINT KEPT (template 2115150 is still loaded): 24 enemy kind(s) of the level before are known again, 0 change(s) can be kept
+[script] [rando]	RANDO-SHOP	STATE frame 6600 load 13: looking for the vendor (weapon config lookups 0 pending) | seed shop mode shuffle, slots yes, shop_runtime true
+[script] [rando]	RANDO-SHOP	weapon config lookups not asked (ran past the 8 ms frame budget) - asked again
+[script] [rando]	RANDO-ENEMIES	scan 5 on nefarious_city: 45 spawner variable(s) (12 new): 33 factory Templates, 12 node Template, 0 node Template group; 32 enemy kind(s) known here; template actors asked before a spawn: 6, answered 0
+[script] [rando]	RANDO-DISCOVER	ObjectiveStateChangedEvent	MissionName=MIS_NEFCITY_01 ObjectiveName=OBJ_NEFCITY_BAZAAR_COMPLETE ObjectiveState=2
+[script] [rando]	RANDO-HUB	objective	MIS_NEFCITY_01	OBJ_NEFCITY_BAZAAR_COMPLETE	2
+[script] [rando]	RANDO-DISCOVER	ObjectiveStateChangedEvent	MissionName=MIS_NEFCITY_01 ObjectiveName=OBJ_NEFCITY_BAR ObjectiveState=1
+[script] [rando]	RANDO-HUB	objective	MIS_NEFCITY_01	OBJ_NEFCITY_BAR	1
+[script] [rando]	RANDO-DISCOVER	CheckpointTriggeredEvent	CheckpointHash=3909050619 Loaded=true
+[script] [rando]	RANDO-TRAVEL	RANDO-CHECKPOINT	CHK_NEFCITY_BAR	hash 3909050619	on	nefarious_city
+[script] [rando]	RANDO-ENEMIES	level summary (checkpoint loaded): 45 spawner variable(s), 0 changed (0 still), budget retries 41 | session factory: on, 44 changed, 0 replaced, 0 original, 0 other | template: on, 0 changed, 0 replaced, 0 original, 0 other | group: on, 0 changed, 0 replaced, 0 original, 0 other
+[script] [rando]	RANDO-ENEMIES	level detail: factory Templates: 33 excluded area (nefcity_early_battle) | SpawnFactory-0 spawns tied to nothing 0 | deaths seen 0 (of our bots 0), bots gone 0 | stalls 0 | jobs dropped 0 | spawns given up 0 | spawn points indexed 26 | species Amoeboids, Goons-4-Less, Indigenous Alien Spitter, Indigenous Crab, Indigenous Puffoid, Indigenous Sandshark, Nefarious troopers, Pirates, Ratchet, Sargasso Wasp
+[script] [rando]	RANDO-ENEMIES	COVERAGE (session): spawn events observed 0, eligible hostile 0 | replaced 0 of 0 | original despite a change 0, something else 0, not changed 0 of 0 (late discovery 0, unknown kind 0, untied 0, EXCLUDED on purpose 0) | changes written 20, read back 20, write failed 0 | replaced bots seen dead 0 of 0 | changed spawners stopped 0 | replacement kinds quarantined 0
+[script] [rando]	RANDO-ENEMIES	COVERAGE by planet:  | by family:  | by encounter: 
+[script] [rando]	RANDO-ENEMIES	checkpoint load: 0 change(s) and 51 enemy kind(s) kept until the level shows it is the same scene
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE POOL: resident 26 | walker 21 | flyer 5 | turret 0 | compatibility max | movement mixed
+[script] [rando]	RANDO-ENEMIES	checkpoint load: the level did not show it is the same scene - nothing kept (0 write(s) put back)
+[script] [rando]	RANDO-SHOP	STATE frame 6720 load 14: looking for the vendor (weapon config lookups 0 pending) | seed shop mode shuffle, slots yes, shop_runtime true
+[script] [rando]	RANDO-ENEMIES	CHECKPOINT KEPT (template 2115150 is still loaded): 24 enemy kind(s) of the level before are known again, 0 change(s) can be kept
+[script] [rando]	RANDO-ENEMIES	scan 7 on nefarious_city: 27 spawner variable(s) (27 new): 27 factory Templates, 0 node Template, 0 node Template group; 32 enemy kind(s) known here; template actors asked before a spawn: 0, answered 0
+[script] [rando]	RANDO-OMEGA	weapon items: reading the scene's component index (83615 components)
+[script] [rando]	RANDO-DISCOVER	ObjectiveStateChangedEvent	MissionName=MIS_NEFCITY_01 ObjectiveName=OBJ_NEFCITY_BAR ObjectiveState=2
+[script] [rando]	RANDO-HUB	objective	MIS_NEFCITY_01	OBJ_NEFCITY_BAR	2
+[script] [rando]	RANDO-DISCOVER	ObjectiveStateChangedEvent	MissionName=MIS_NEFCITY_01 ObjectiveName=OBJ_NEFCITY_BAR_COMPLETE ObjectiveState=1
+[script] [rando]	RANDO-HUB	objective	MIS_NEFCITY_01	OBJ_NEFCITY_BAR_COMPLETE	1
+[script] [rando]	RANDO-DISCOVER	CheckpointTriggeredEvent	CheckpointHash=3557787708 Loaded=true
+[script] [rando]	RANDO-TRAVEL	RANDO-CHECKPOINT	CHK_NEFCITY_SKIDD_FOLLOW	hash 3557787708	on	nefarious_city
+[script] [rando]	RANDO-ENEMIES	level summary (checkpoint loaded): 27 spawner variable(s), 0 changed (0 still), budget retries 45 | session factory: on, 44 changed, 0 replaced, 0 original, 0 other | template: on, 0 changed, 0 replaced, 0 original, 0 other | group: on, 0 changed, 0 replaced, 0 original, 0 other
+[script] [rando]	RANDO-ENEMIES	level detail: factory Templates: 27 excluded area (nefcity_early_battle) | SpawnFactory-0 spawns tied to nothing 0 | deaths seen 0 (of our bots 0), bots gone 0 | stalls 0 | jobs dropped 0 | spawns given up 0 | spawn points indexed 0 | species Amoeboids, Goons-4-Less, Indigenous Alien Spitter, Indigenous Crab, Indigenous Puffoid, Indigenous Sandshark, Nefarious troopers, Pirates, Ratchet, Sargasso Wasp
+[script] [rando]	RANDO-ENEMIES	COVERAGE (session): spawn events observed 0, eligible hostile 0 | replaced 0 of 0 | original despite a change 0, something else 0, not changed 0 of 0 (late discovery 0, unknown kind 0, untied 0, EXCLUDED on purpose 0) | changes written 20, read back 20, write failed 0 | replaced bots seen dead 0 of 0 | changed spawners stopped 0 | replacement kinds quarantined 0
+[script] [rando]	RANDO-ENEMIES	COVERAGE by planet:  | by family:  | by encounter: 
+[script] [rando]	RANDO-ENEMIES	checkpoint load: 0 change(s) and 51 enemy kind(s) kept until the level shows it is the same scene
+[script] [rando]	RANDO-ENEMIES	GLOBAL TEMPLATE POOL: resident 26 | walker 21 | flyer 5 | turret 0 | compatibility max | movement mixed
+[script] [rando]	RANDO-DISCOVER	ObjectiveStateChangedEvent	MissionName=MIS_NEFCITY_01 ObjectiveName=OBJ_NEFCITY_BAR_COMPLETE ObjectiveState=2
+[script] [rando]	RANDO-HUB	objective	MIS_NEFCITY_01	OBJ_NEFCITY_BAR_COMPLETE	2
+[script] [rando]	RANDO-DISCOVER	ObjectiveStateChangedEvent	MissionName=MIS_NEFCITY_01 ObjectiveName=OBJ_NEFCITY_SKIDD_FOLLOW ObjectiveState=1
+[script] [rando]	RANDO-HUB	objective	MIS_NEFCITY_01	OBJ_NEFCITY_SKIDD_FOLLOW	1
+[script] [rando]	RANDO-ENEMIES	checkpoint load: the level did not show it is the same scene - nothing kept (0 write(s) put back)
+[script] [rando]	RANDO-SHOP	STATE frame 7080 load 15: looking for the vendor (weapon config lookups 0 pending) | seed shop mode shuffle, slots yes, shop_runtime true
+[script] [rando]	RANDO-OMEGA	weapon items: reading the scene's component index (77532 components)
+[script] [rando]	RANDO-HUB	story	MIS_NEFCITY_01	is at OBJ_NEFCITY_SKIDD_FOLLOW
+[script] [rando]	RANDO-KEY	-		key_enemies
+[script] [rando]	[ENEMY RANDOMIZER OFF] (-)
+[script] [rando]	RANDO-SPAWNERS	Enemy Randomizer	OFF (-)
+[script] [rando]	RANDO-NOTIFY	Enemy Randomizer: OFF
+[script] [rando]	RANDO-KEY	-		key_enemies
+[script] [rando]	[ENEMY RANDOMIZER ON] (-)
+[script] [rando]	RANDO-SPAWNERS	Enemy Randomizer	ON (-)
+[script] [rando]	RANDO-NOTIFY	Enemy Randomizer: ON
+[script] [rando]	RANDO-KEY	-	with Ctrl	key_enemies
+[script] [rando]	RANDO-NOTIFY	Enemy Randomizer live status: OFF
+[script] [rando]	RANDO-KEY	-	with Ctrl	key_enemies
+[script] [rando]	RANDO-NOTIFY	Enemy Randomizer live status: ON
+[script] [rando]	RANDO-REAL	already in the game:	weapon:pixelizer	(equipped)
+[script] [rando]	RANDO-DISCOVER	BotDeathCompleteEvent	
+[script] [rando]	RANDO-ENEMIES	scan 40 on nefarious_city: 57 spawner variable(s) (24 new): 57 factory Templates, 0 node Template, 0 node Template group; 32 enemy kind(s) known here; template actors asked before a spawn: 0, answered 0
+[script] [rando]	RANDO-DISCOVER	GainBoltEvent	NewBolts=243 TotalBolts=278
+[script] [rando]	RANDO-ENEMIES	scan 52 on nefarious_city: 70 spawner variable(s) (13 new): 70 factory Templates, 0 node Template, 0 node Template group; 32 enemy kind(s) known here; template actors asked before a spawn: 0, answered 0
+[script] [rando]	RANDO-OMEGA	RANDO-ERROR	search:	scripts\17_rando_omega.lua:676: ran past the 8 ms frame budget
+[script] [rando]	RANDO-DISCOVER	GainBoltEvent	NewBolts=1 TotalBolts=279
+[script] [rando]	RANDO-ENEMIES	scan 65 on nefarious_city: 82 spawner variable(s) (12 new): 70 factory Templates, 12 node Template, 0 node Template group; 32 enemy kind(s) known here; template actors asked before a spawn: 6, answered 0
+[script] [rando]	RANDO-DISCOVER	GainBoltEvent	NewBolts=43 TotalBolts=322
+[script] [rando]	RANDO-DISCOVER	GainBoltEvent	NewBolts=24 TotalBolts=346
+[script] [rando]	RANDO-DISCOVER	GainBoltEvent	NewBolts=1 TotalBolts=347
+[script] [rando]	RANDO-DISCOVER	GainBoltEvent	NewBolts=198 TotalBolts=545
+[script] [rando]	RANDO-OMEGA	RANDO-ERROR	search:	scripts\17_rando_omega.lua:665: ran past the 8 ms frame budget
+[script] [rando]	RANDO-DISCOVER	GainBoltEvent	NewBolts=39 TotalBolts=584
+[script] [rando]	RANDO-DISCOVER	GainBoltEvent	NewBolts=1 TotalBolts=585
+[script] [rando]	RANDO-DISCOVER	GainBoltEvent	NewBolts=175 TotalBolts=760
+[script] [rando]	RANDO-DISCOVER	GainBoltEvent	NewBolts=11 TotalBolts=771
+[script] [rando]	RANDO-KEY	-	with Ctrl	key_enemies
+[script] [rando]	RANDO-NOTIFY	Enemy Randomizer live status: OFF
+[script] [rando]	RANDO-KEY	F11		enemy_emergency_rescue
+[script] [rando]	[ENEMY RANDOMIZER OFF] (Emergency recovery (F11))
+[script] [rando]	RANDO-SPAWNERS	Enemy Randomizer	OFF (Emergency recovery (F11))
+[script] [rando]	RANDO-ENEMIES	EMERGENCY SAFE MODE ON: no further enemy replacements this game session; stage-owned variables are restored as their zones are scanned
+[script] [rando]	RANDO-NOTIFY	EMERGENCY SAFE MODE: enemy replacement is disabled for this game session; loaded .stage spawners are being restored to their native templates
+[script] [rando]	RANDO-KEY	0		key_shuffle
+[script] [rando]	[PLANET SHUFFLE OFF] (0)
+[script] [rando]	RANDO-HUB	hub at rest:	planet shuffle off
+[script] [rando]	RANDO-HUB	planet shuffle OFF (0): the game's own travel, levels and stories are left alone
+[script] [rando]	RANDO-NOTIFY	Randomizer: planet shuffle OFF - travel and levels are the game's own (items stay randomized)
+[script] [rando]	RANDO-KEY	-		key_enemies
+[script] [rando]	[ENEMY RANDOMIZER ON] (-)
+[script] [rando]	RANDO-SPAWNERS	Enemy Randomizer	ON (-)
+[script] [rando]	RANDO-NOTIFY	Enemy Randomizer: ON
+[script] [rando]	RANDO-KEY	-		key_enemies
+[script] [rando]	[ENEMY RANDOMIZER OFF] (-)
+[script] [rando]	RANDO-SPAWNERS	Enemy Randomizer	OFF (-)
+[script] [rando]	RANDO-NOTIFY	Enemy Randomizer: OFF
+[script] [rando]	RANDO-KEY	-		key_enemies
+[script] [rando]	[ENEMY RANDOMIZER ON] (-)
+[script] [rando]	RANDO-SPAWNERS	Enemy Randomizer	ON (-)
+[script] [rando]	RANDO-NOTIFY	Enemy Randomizer: ON
+[script] [rando]	RANDO-KEY	0		key_shuffle
+[script] [rando]	[PLANET SHUFFLE ON] (0)
+[script] [rando]	RANDO-HUB	planet shuffle ON (0)
+[script] [rando]	RANDO-NOTIFY	Randomizer: planet shuffle ON
+[script] [rando]	RANDO-KEY	-	with Ctrl	key_enemies
+[script] [rando]	RANDO-NOTIFY	Enemy Randomizer live status: ON
+[script] [rando]	RANDO-DISCOVER	PlanetChangedEvent	OldPlanetName=NefCity
+[script] [rando]	RANDO-DISCOVER	EndMissionDevstatsEvent	EndReason=4 IsReplay=false MissionDuration=431.03540039062 MissionName=MIS_INTRO MissionSegmentId=2CFED885AC3F03ADBABBEF3C3081171D
+[script] [rando]	RANDO-ENEMIES	STORY SAFETY mission ended:	MIS_INTRO
+[script] [rando]	RANDO-DISCOVER	EndMissionDevstatsEvent	EndReason=4 IsReplay=false MissionDuration=341.6552734375 MissionName=MIS_NEFCITY_01 MissionSegmentId=D77C064D8893F59F73479BAC69F10FD2
+[script] [rando]	RANDO-ENEMIES	STORY SAFETY mission ended:	MIS_NEFCITY_01
+[script] [rando]	RANDO-DISCOVER	EndMissionDevstatsEvent	EndReason=4 IsReplay=false MissionDuration=431.03540039062 MissionName=MIS_RYNO_PLANS MissionSegmentId=E98E5FF1FA5DF1DD7D06135B05E19902
+[script] [rando]	RANDO-ENEMIES	level summary (checkpoint loaded): 82 spawner variable(s), 0 changed (0 still), budget retries 98 | session factory: on, 44 changed, 0 replaced, 0 original, 0 other | template: on, 0 changed, 0 replaced, 0 original, 0 other | group: on, 0 changed, 0 replaced, 0 original, 0 other
+[script] [rando]	RANDO-ENEMIES	level detail: factory Templates: 70 excluded area (nefcity_early_battle) | SpawnFactory-0 spawns tied to nothing 0 | deaths seen 17 (of our bots 0), bots gone 0 | stalls 0 | jobs dropped 0 | spawns given up 0 | spawn points indexed 26 | species Amoeboids, Goons-4-Less, Indigenous Alien Spitter, Indigenous Crab, Indigenous Puffoid, Indigenous Sandshark, Nefarious troopers, Pirates, Ratchet, Sargasso Wasp
+[script] [rando]	RANDO-ENEMIES	COVERAGE (session): spawn events observed 0, eligible hostile 0 | replaced 0 of 0 | original despite a change 0, something else 0, not changed 0 of 0 (late discovery 0, unknown kind 0, untied 0, EXCLUDED on purpose 0) | changes written 20, read back 20, write failed 0 | replaced bots seen dead 0 of 0 | changed spawners stopped 0 | replacement kinds quarantined 0
+[script] [rando]	RANDO-ENEMIES	COVERAGE by planet:  | by family:  | by encounter: 
+[script] [rando]	RANDO-DISCOVER	StartMissionDevstatsEvent	IsReplay=false MissionName=MIS_RYNO_PLANS MissionSegmentId=2831190F35F0CFDCCD0AC4967483D01E
+[script] [rando]	RANDO-ENEMIES	STORY SAFETY mission active:	MIS_INTRO
+[script] [rando]	RANDO-DISCOVER	StartMissionDevstatsEvent	IsReplay=false MissionName=MIS_INTRO MissionSegmentId=6D3B04EDECA08BD70C7D7470E7EB7AA9
+[script] [rando]	RANDO-ENEMIES	STORY SAFETY mission started:	MIS_INTRO
+[rivet] fini
+[rivet] unloading renderdoc
+[rivet] Overlay fini
+[rivet] AssetLoader fini
+[loader] closing 0/BC249C3B41EEE001
+[loader] closing 0/A564687338CFCD77
+[loader] closing 0/8241AB5F171B1719
+[loader] closing 0/80097DED02BAD963
+[loader] closing 0/852C08CA3AA9CB05
+[loader] closing ui/loaded/exported/hud/mm_5.json
+[loader] closing 0/8816C71835388B03
+[loader] closing 0/8045716F0B07FC79
+[loader] closing ui/loaded/exported/hud/mm_2.json
+[loader] closing 0/86F811E2EEC09A66
+[loader] closing 0/824BAD7DAB9284A5
+[loader] closing 0/80CC61E59320D466
+[loader] closing 0/80D09E3DFA2F8264
+[loader] closing 0/83AFAAA23A8FB792
+[loader] closing 0/97D1C42190DB6203
+[loader] closing 0/8CC9DF44D7022686
+[loader] closing 0/867F7E25EF0492D6
+[loader] closing 0/89D86865003AA63A
+[loader] closing ui/loaded/exported/hud/mm_0.json
+[loader] closing 0/8BE347479787E67E
+[loader] closing 0/90E82C6B8BF1CF09
+[loader] closing 0/BA6C40824961ECB4
+[loader] closing 0/94FB58B914E96790
+[loader] closing 0/B8795B4BA5548E8B
+[loader] closing 0/A216A2E57CBCFC46
+[loader] closing 0/95B77F36997EF09F
+[loader] closing 0/BA109E2699A73B42
+[loader] closing 0/97C61F0EA0A7ED29
+[loader] closing 0/9885B11B435A1495
+[loader] closing 0/9BA30E094ED052B7
+[loader] closing 0/9C384EBE6A82AC64
+[loader] closing 0/A3302F3E0B956231
+[loader] closing 0/A34E95C2AA78EB9D
+[loader] closing ui/loaded/exported/hud/mm_1.json
+[loader] closing 0/A380A305746A2353
+[loader] closing 0/B31FD1DC07EA15DE
+[loader] closing 0/AC61B87B4703944B
+[loader] closing 0/A3DC23A15D03C8EE
+[loader] closing 0/A74871F8407AD325
+[loader] closing 0/AA55B158AA1FB03B
+[loader] closing 0/AAA2124DFBB44ADA
+[loader] closing 0/AC229BE9F70073AB
+[loader] closing 0/ACB8A629EFD5730D
+[loader] closing 0/AD77B7883A9AB0E4
+[loader] closing 0/B01B18D01F7E68A4
+[loader] closing 0/B21E68291A604C18
+[loader] closing 0/B57A28699BEFA348
+[loader] closing 0/B8D4420EA7AC3256
+[loader] closing 0/BF68FE565BB13886
+[loader] closing ui/loaded/exported/hud/mm_3.json
+[loader] closing ui/loaded/exported/hud/mm_7.json
+[loader] closing ui/loaded/exported/hud/mm_4.json
+[loader] closing ui/loaded/exported/hud/mm_6.json
+[rivet] fini complete
