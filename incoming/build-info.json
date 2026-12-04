@@ -1,0 +1,15 @@
+{
+  "release": "V1.5 \u2014 Visual Controls Preview",
+  "version": "1.5",
+  "app_title": "RatchetPort V1.5 \u2014 Visual Controls Preview",
+  "source_commit": "182e7d70dc8a7c7578a365376e7921eec7a3c327",
+  "ffmpeg_license": "LGPL version 2.1 or later",
+  "ffmpeg_source": "ffmpeg-9.0.2.tar.xz",
+  "ffmpeg_source_sha256": "8c3850283eb25fa026482078a04051e0be17347b09ef81a0849bec15a96e002e",
+  "python": "3.12.10",
+  "packages": {
+    "Pillow": "13.0.0",
+    "iced-x86": "1.21.0",
+    "PyInstaller": "6.22.3"
+  }
+}

@@ -1,0 +1,29 @@
+RATCHET AND CLANK - PORTABLE START
+
+Double-click Start Ratchet and Clank.bat to play.
+For graphics, controls and other options, use Open Ratchet and Clank Settings.bat.
+Both automatically select the Game folder beside RatchetPort.exe.
+
+Extract the entire package before starting. Keep Game, scripts, bin, _internal,
+launcher and the other supplied files together. You can move or rename the outer
+folder: the BAT refreshes the game path on every start using its own location.
+There is no fixed Windows username or drive letter in the portable helper.
+
+First-start preparation can take a few minutes. Keep the startup console open
+while playing. Errors remain visible; RatchetPort also writes last_run.log.
+Use Insert or R3 + L2 for the in-game settings overlay.
+
+The helper changes only game_dir in settings.json and sets process-local data
+paths. Other saved settings remain intact. RatchetPort creates its normal user,
+out and configuration files when it runs. These may include saves and personal
+settings; they are not needed to find Game on a different computer.
+
+RatchetPort V1.5 supports CUSA01047 USA v1.00. Windows 10/11 x64, a compatible
+CPU and Vulkan GPU/drivers are still required; a portable path does not change
+the port's hardware requirements or game compatibility.
+
+Optional diagnostics (no game launch):
+  Start Ratchet and Clank.bat -Check
+  Start Ratchet and Clank.bat -ConfigureOnly
+
+This helper does not download, update or modify game files.
