@@ -1,0 +1,176 @@
+
+##### install.py  2026-12-26 20:31:16
+
+========================================================================
+ Rift Apart Randomizer v1.58-DEV21 (kit 10.6.15) - installer
+========================================================================
+Game folder: E:\Users\Ray\Desktop\Games\Ratchet.and.Clank.Rift.Apart Modded  (this folder is inside the game folder)
+Game folder OK: E:\Users\Ray\Desktop\Games\Ratchet.and.Clank.Rift.Apart Modded
+rivet.toml: lists mods/RandoEnemies.stage
+rivet.toml: already set up correctly
+
+========================================================================
+ 1/4  Building the enemy level files from your game (a few minutes; every enemy, as in DEV18)
+========================================================================
+stage_allgame 4.0.0-alpha.1: 9046 zone(s) to scan (lz4 package)
+bundled in-game evidence: verdicts_2026-11-25_ardolis.json, verdicts_2026-11-26_015324.json, verdicts_2026-12-19_protected.json
+verdicts: NO SPAWN 32, WORKED 5, NOT REACHED 133, STUCK 1
+  scanned 25/9046 zones (0 s)
+  scanned 100/9046 zones (1 s)
+  scanned 125/9046 zones (1 s)
+  scanned 150/9046 zones (1 s)
+  scanned 575/9046 zones (4 s)
+  scanned 600/9046 zones (4 s)
+  scanned 675/9046 zones (5 s)
+  scanned 975/9046 zones (5 s)
+  scanned 1125/9046 zones (5 s)
+  scanned 1200/9046 zones (6 s)
+  scanned 1325/9046 zones (6 s)
+  scanned 2075/9046 zones (6 s)
+  scanned 5250/9046 zones (7 s)
+  scanned 6275/9046 zones (7 s)
+  scanned 6675/9046 zones (8 s)
+  scanned 6700/9046 zones (8 s)
+  scanned 6900/9046 zones (8 s)
+  scanned 7300/9046 zones (8 s)
+  scanned 7550/9046 zones (8 s)
+  scanned 8075/9046 zones (8 s)
+learned from your verdicts: 1 co-owner class/plug pair(s) seen working, 0 class(es) seen failing
+scan done: 9046 zones, 109 with factories, 1324 factories, 447 errors
+
+==== profile v4 -> E:\Users\Ray\Desktop\Games\Ratchet.and.Clank.Rift.Apart Modded\ratchet-rift-apart-randomizer-dev-work-global-runtime-enemy-registry\builds\v1.00_20261226-203116
+V5 zone exclusions: 0 path fragment(s) kept native: none
+ZONE REFUSED levels\i29\overlay\storymission\mis_sarg_02_dummy_shipnav_arya\mis_sarg_02_dummy_shipnav_arya_gameplay.zone: SV #234: type/aux/padding changed
+  Global enemy asset catalog: 26 regular enemy actor asset(s)
+  V5 excluded zones (left native): 0
+  Template-adapter census: 798 plug records; 766 exact SpawnerScriptAction nodes; 1 patched in V3
+# .stage Enemy Randomizer - all-planet build (stage_allgame 4.0.0-alpha.1, v4.0-dev)
+
+Seed `RiftApart-Enemy-V5.0`. Source: game folder. Reader: lz4 package. Scan time 9 s.
+
+## Totals
+
+| | |
+|---|---|
+| zone assets in the game's dag | 32300 |
+| zones scanned / decoded | 9046 / 8599 |
+| zones not in the toc | 23254 |
+| zone status | no actors 7494, no scripts 641, ok 464, not decodable 447 |
+| zones that hold spawner factories | 109 |
+| spawner factories (all kinds) | 1324 |
+| of them enemy spawners | 936 |
+| **factory changes** | **143 (15% of discovered enemy factories)** |
+| zones changed | 40 |
+| planets with changes | 8 |
+| replacement enemy kinds used | 24 |
+| other spawner nodes (`Template` adapter, census) | 638 |
+| exact `SpawnerScriptAction` class candidates | 766 |
+| structurally eligible node adapters (single-owner or safe shared-owner local regular enemy) | 5 |
+| shared-owner node records with verified all-spawner ownership | 0 |
+| shared-owner node records retained due unsafe co-owners | 540 |
+| exact node Template variables changed | 1 |
+| owner spawner nodes covered by node Template changes | 1 |
+| .stage total unique Script Vars entries changed (factory + node adapters) | 144 |
+| .stage size | 6.5 MB on disk, 40 zone members |
+
+Change tiers: kin 96, proven 43, confirmed 4, node-template 1.
+Spawn-point tiers: volume 107, external-unresolved 33, clue-native 2, external-volume 1, node-template 1.
+
+- **confirmed**: the exact replacement UID was observed spawning in supplied runtime verdict evidence (or in the bundled historical evidence); the latest observed result takes precedence.
+- **node-template** changes are experimental exact SpawnerScriptAction Template-plug rewrites; they have no factory Locations plug, so spawn-point compatibility remains an in-game test requirement.
+- **proven**: the pair has in-game evidence (built-in table, your logs, the .stage runs). NOT yet seen at this spawner.
+- **kin**: same faction and movement group, the kit's KILLABLE rule. Unverified in game.
+- spawn points: `volume` local volume; `clue-native` an anim clue the game itself uses for the replacement; `external-volume` another zone's non-clue actor; `clue-family` a clue of the same family; `external-unresolved` an actor no zone holds (2 of 2 worked in game).
+
+## The confirmed changes
+
+- D1A7D6BCB7D49192 -> 9DAB1A3F988A5DD8: PIN REFUSED: R1 shared variable: 2 owners, co-owner class/plug 31B870E3/F7EDFFC8 never seen in a runtime success
+- F4A2328B673A85BA -> 962053F44CC228D6: kept (WORKED in the latest supplied runtime evidence)
+- B854C8E8843809A4 -> CA2C47B038397AEF: kept (WORKED in the latest supplied runtime evidence)
+- B2B978B5BC3D8A4D -> D78BDDE784EF233E: kept (WORKED in the latest supplied runtime evidence)
+- C0DE28964E8564CB -> D78BDDE784EF233E: kept (WORKED in the latest supplied runtime evidence)
+
+
+PIN D1A7D6BCB7D49192 -> 9DAB1A3F988A5DD8: PIN REFUSED: R1 shared variable: 2 owners, co-owner class/plug 31B870E3/F7EDFFC8 never seen in a runtime success
+PIN F4A2328B673A85BA -> 962053F44CC228D6: kept (WORKED in the latest supplied runtime evidence)
+PIN B854C8E8843809A4 -> CA2C47B038397AEF: kept (WORKED in the latest supplied runtime evidence)
+PIN B2B978B5BC3D8A4D -> D78BDDE784EF233E: kept (WORKED in the latest supplied runtime evidence)
+PIN C0DE28964E8564CB -> D78BDDE784EF233E: kept (WORKED in the latest supplied runtime evidence)
+CHECK E:\Users\Ray\Desktop\Games\Ratchet.and.Clank.Rift.Apart Modded\ratchet-rift-apart-randomizer-dev-work-global-runtime-enemy-registry\builds\v1.00_20261226-203116\RandoEnemies.stage: 144 change(s) in 40 zone member(s) re-read and compared with the game's zones: PASS
+written: 15_rando_global_enemy_assets.lua, 18_rando_stage_enemies.lua, 18_rando_stage_manifest.lua, COVERAGE_REPORT.md, RandoEnemies.stage, changes.csv, inventory.csv, inventory.json, runtime_scripts, stage_enemies_manifest.json, template_adapter_inventory.csv
+
+========================================================================
+ 2/4  Checking the build against your game files
+========================================================================
+CHECK E:\Users\Ray\Desktop\Games\Ratchet.and.Clank.Rift.Apart Modded\ratchet-rift-apart-randomizer-dev-work-global-runtime-enemy-registry\builds\v1.00_20261226-203116\RandoEnemies.stage: 144 change(s) in 40 zone member(s) re-read and compared with the game's zones: PASS
+
+========================================================================
+ 3/4  Installing (everything replaced is backed up)
+========================================================================
+NOTE rivet.toml: it does not list mods/RandoEnemies.stage under [assets] paths (not touched): rivet_hook will not load the .stage until it does; the Lua route still works.
+CHECK E:\Users\Ray\Desktop\Games\Ratchet.and.Clank.Rift.Apart Modded\ratchet-rift-apart-randomizer-dev-work-global-runtime-enemy-registry\builds\v1.00_20261226-203116\RandoEnemies.stage: 144 change(s) in 40 zone member(s) re-read and compared with the game's zones: PASS
+installed mods/RandoEnemies.stage
+installed scripts/15_rando_global_enemy_assets.lua
+installed scripts/18_rando_stage_manifest.lua
+installed scripts/18_rando_stage_enemies.lua
+installed scripts/01_rando_data.lua
+installed scripts/02_rando_generator.lua
+installed scripts/03_rando_campaign.lua
+installed scripts/04_rando_settings.lua
+installed scripts/05_rando_bindings.lua
+installed scripts/06_rando_capabilities.lua
+installed scripts/09_rando_real.lua
+installed scripts/10_rando_runtime.lua
+installed scripts/11_rando_campaign.lua
+installed scripts/12_rando_shop.lua
+installed scripts/13_rando_armor.lua
+installed scripts/14_rando_travel.lua
+installed scripts/15_rando_hub.lua
+installed scripts/16_rando_spawners.lua
+installed scripts/17_rando_omega.lua
+installed scripts/19_rando_enemy_exclusions.lua
+installed scripts/19_rando_enemy_registry.lua
+installed scripts/20_rando_vkey.lua
+installed scripts/enemy.lua
+installed scripts/22_rando_save.lua
+installed scripts/23_rando_menu.lua
+installed scripts/25_rando_abilities.lua
+installed scripts/26_rando_extras.lua
+NOTE: scripts/04_rando_settings.lua was replaced by the kit's. Your previous one is E:\Users\Ray\Desktop\Games\Ratchet.and.Clank.Rift.Apart Modded\rando_stage_backup\20261226-203211\scripts\04_rando_settings.lua - copy single options back by hand.
+backup of the files it replaced: E:\Users\Ray\Desktop\Games\Ratchet.and.Clank.Rift.Apart Modded\rando_stage_backup\20261226-203211
+moved 25_rando_gadget_ids.lua
+Backup (nothing was deleted): E:\Users\Ray\Desktop\Games\Ratchet.and.Clank.Rift.Apart Modded\rando_stage_backup\stale_scripts_20261226-203211
+Your old 04_rando_settings.lua, if you had one, is replaced by V5's; copy single options back by hand if you want them.
+
+scripts\21_rando_skiptest.lua: copied
+1 script(s) the stage tool does not install were copied
+scripts\04_rando_settings.lua: enemy settings are DEV18's again (every enemy randomized)
+rando_companion\Install-ArsenalRestored.bat: removed (no longer used; a copy is in the backup folder)
+rando_companion\Start-Companion.bat: removed (no longer used; a copy is in the backup folder)
+rando_companion\Install-ArsenalRestored.ps1: removed (no longer used; a copy is in the backup folder)
+rando_companion\RandoCompanion.ps1: removed (no longer used; a copy is in the backup folder)
+scripts\21_rando_skiptest.lua: already the kit's
+rando_give_v8.dll: already the kit's
+rando_give.dll: already the kit's
+rivet_hook.dll: already the kit's custom build
+menu: the list menu was added to the game's overlay page (mods\default)
+gadget scan: Hurlshot 0, Phantom Dash 0 config candidate(s) in the dag (tools\gadget_report.txt; scripts\25_rando_gadget_ids.lua)
+
+========================================================================
+ 4/4  Verifying the game folder
+========================================================================
+  ok: manifest + .stage belong together; 144 zone entries, 9 of them in Nefarious City
+  rivet.toml: lists mods/RandoEnemies.stage
+
+========================================================================
+ INSTALLED: Rift Apart Randomizer v1.58-DEV21 (kit 10.6.15)
+========================================================================
+Everything is in place (enemy level files included). INSTALL.bat is the only file you ever need: run it again after every update.
+Just start the game - no companion window is needed: the game saves your progress itself. In rivet.log you should see:
+    RANDO-KIT release v1.58-DEV21 (kit 10.6.15)
+    [loader] mod path mods/RandoEnemies.stage is overstrike stage format.
+    [loader] mod path mods/default is rivet format.   (the picture menu)
+    RANDO-SKIP loaded (skip-v7) ...
+    RANDO-SAVE in-game saving is on
+If a fight stalls: F10 lists what the game says is in progress, Ctrl+F10 pressed twice finishes that objective. V puts the randomizer's changes back.
+After playing, copy rivet.log BEFORE starting the game again (it is rewritten at every launch) if you want to report a problem.
